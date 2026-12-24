@@ -1,0 +1,253 @@
+{
+  "v": 3,
+  "attachments": {},
+  "boards": {
+    "Create.dc.html": {
+      "x": 0,
+      "y": 0,
+      "w": 794,
+      "h": 1123,
+      "title": "Player 1 \u2014 Making a character",
+      "paper": "a4"
+    },
+    "Main.dc.html": {
+      "x": 874,
+      "y": 0,
+      "w": 794,
+      "h": 1123,
+      "title": "Player 2 \u2014 Domains",
+      "paper": "a4"
+    },
+    "Rules.dc.html": {
+      "x": 1748,
+      "y": 0,
+      "w": 794,
+      "h": 1123,
+      "title": "Player 3 \u2014 Rolls and combat",
+      "paper": "a4"
+    },
+    "Morale.dc.html": {
+      "x": 2622,
+      "y": 0,
+      "w": 794,
+      "h": 1123,
+      "title": "Player 4 \u2014 Morale and luck",
+      "paper": "a4"
+    },
+    "Rules2.dc.html": {
+      "x": 0,
+      "y": 1243,
+      "w": 794,
+      "h": 1123,
+      "title": "Player 5 \u2014 Gear and inventory",
+      "paper": "a4"
+    },
+    "Magic.dc.html": {
+      "x": 874,
+      "y": 1243,
+      "w": 794,
+      "h": 1123,
+      "title": "Player 6 \u2014 Magic and health",
+      "paper": "a4"
+    },
+    "Explore.dc.html": {
+      "x": 1748,
+      "y": 1243,
+      "w": 794,
+      "h": 1123,
+      "title": "Player 7 \u2014 Exploring",
+      "paper": "a4"
+    },
+    "Rest.dc.html": {
+      "x": 2622,
+      "y": 1243,
+      "w": 794,
+      "h": 1123,
+      "title": "Player 8 \u2014 Resting and downtime",
+      "paper": "a4"
+    },
+    "ClassSheet.dc.html": {
+      "x": 0,
+      "y": 2486,
+      "w": 794,
+      "h": 1123,
+      "title": "Paladin",
+      "paper": "a4"
+    },
+    "Crusader.dc.html": {
+      "x": 874,
+      "y": 2486,
+      "w": 794,
+      "h": 1123,
+      "title": "Crusader",
+      "paper": "a4"
+    },
+    "Priest.dc.html": {
+      "x": 1748,
+      "y": 2486,
+      "w": 794,
+      "h": 1123,
+      "title": "Priest",
+      "paper": "a4"
+    },
+    "Monk.dc.html": {
+      "x": 0,
+      "y": 3729,
+      "w": 794,
+      "h": 1123,
+      "title": "Monk",
+      "paper": "a4"
+    },
+    "Shaman.dc.html": {
+      "x": 874,
+      "y": 3729,
+      "w": 794,
+      "h": 1123,
+      "title": "Shaman",
+      "paper": "a4"
+    },
+    "Druid.dc.html": {
+      "x": 1748,
+      "y": 3729,
+      "w": 794,
+      "h": 1123,
+      "title": "Druid",
+      "paper": "a4"
+    },
+    "Abjurer.dc.html": {
+      "x": 0,
+      "y": 4972,
+      "w": 794,
+      "h": 1123,
+      "title": "Abjurer",
+      "paper": "a4"
+    },
+    "Wizard.dc.html": {
+      "x": 874,
+      "y": 4972,
+      "w": 794,
+      "h": 1123,
+      "title": "Wizard",
+      "paper": "a4"
+    },
+    "Bard.dc.html": {
+      "x": 1748,
+      "y": 4972,
+      "w": 794,
+      "h": 1123,
+      "title": "Bard",
+      "paper": "a4"
+    },
+    "DeathKnight.dc.html": {
+      "x": 0,
+      "y": 6215,
+      "w": 794,
+      "h": 1123,
+      "title": "Death Knight",
+      "paper": "a4"
+    },
+    "Warlock.dc.html": {
+      "x": 874,
+      "y": 6215,
+      "w": 794,
+      "h": 1123,
+      "title": "Warlock",
+      "paper": "a4"
+    },
+    "PlagueDoctor.dc.html": {
+      "x": 1748,
+      "y": 6215,
+      "w": 794,
+      "h": 1123,
+      "title": "Plague Doctor",
+      "paper": "a4"
+    },
+    "Warrior.dc.html": {
+      "x": 0,
+      "y": 7458,
+      "w": 794,
+      "h": 1123,
+      "title": "Warrior",
+      "paper": "a4"
+    },
+    "Hunter.dc.html": {
+      "x": 874,
+      "y": 7458,
+      "w": 794,
+      "h": 1123,
+      "title": "Hunter",
+      "paper": "a4"
+    },
+    "Alchemist.dc.html": {
+      "x": 1748,
+      "y": 7458,
+      "w": 794,
+      "h": 1123,
+      "title": "Alchemist",
+      "paper": "a4"
+    },
+    "GM1.dc.html": {
+      "x": 0,
+      "y": 8701,
+      "w": 794,
+      "h": 1123,
+      "title": "GM 1 \u2014 Dungeon and enemies",
+      "paper": "a4"
+    },
+    "GM2.dc.html": {
+      "x": 874,
+      "y": 8701,
+      "w": 794,
+      "h": 1123,
+      "title": "GM 2 \u2014 Traps, encounters, loot",
+      "paper": "a4"
+    },
+    "GM3.dc.html": {
+      "x": 1748,
+      "y": 8701,
+      "w": 794,
+      "h": 1123,
+      "title": "GM 3 \u2014 Bosses",
+      "paper": "a4"
+    }
+  },
+  "createdOnFiles": {
+    "at": "2026-11-08T10:20:00Z",
+    "v": 1
+  },
+  "designSystems": [],
+  "launch": {
+    "view": "canvas"
+  },
+  "notes": {},
+  "order": [
+    "Create.dc.html",
+    "Main.dc.html",
+    "Rules.dc.html",
+    "Morale.dc.html",
+    "Rules2.dc.html",
+    "Magic.dc.html",
+    "Explore.dc.html",
+    "Rest.dc.html",
+    "ClassSheet.dc.html",
+    "Crusader.dc.html",
+    "Priest.dc.html",
+    "Monk.dc.html",
+    "Shaman.dc.html",
+    "Druid.dc.html",
+    "Abjurer.dc.html",
+    "Wizard.dc.html",
+    "Bard.dc.html",
+    "DeathKnight.dc.html",
+    "Warlock.dc.html",
+    "PlagueDoctor.dc.html",
+    "Warrior.dc.html",
+    "Hunter.dc.html",
+    "Alchemist.dc.html",
+    "GM1.dc.html",
+    "GM2.dc.html",
+    "GM3.dc.html"
+  ],
+  "pages": [],
+  "title": "Reference Sheets"
+}

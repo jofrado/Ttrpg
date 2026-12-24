@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Status tokens, sheet 1: conditions</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>body{margin:0;background:#ffffff}</style>
+</helmet>
+<div style="width: 794px; height: 1123px; box-sizing: border-box; padding: 40px; display: flex; flex-direction: column; gap: 12px; font-family: Inter, sans-serif; color: #231f1a; background: #ffffff;">
+  <div style="display: flex; justify-content: space-between; align-items: baseline; height: 28px;">
+    <h1 style="margin: 0; font-family: Cinzel, serif; font-size: 20px; letter-spacing: 0.08em;">Status Tokens · Conditions</h1>
+    <span style="font-size: 11px; color: #5c554b;">Cut along the dashed lines · hand to whoever is affected</span>
+  </div>
+  <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); grid-auto-rows: 156px; gap: 12px;">
+    <sc-for list="{{tokens}}" as="t" hint-placeholder-count="18">
+      <div style="border: 1.2px dashed #8f8679; border-radius: 10px; padding: 6px; box-sizing: border-box; display: flex;">
+        <div style="flex-grow: 1; border: 2px solid {{t.color}}; border-radius: 6px; display: flex; flex-direction: column; overflow: hidden;">
+          <div style="background: {{t.color}}; color: #ffffff; display: flex; justify-content: space-between; align-items: center; padding: 3px 8px; font-size: 9.5px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase;"><span>{{t.kind}}</span><span>{{t.tag}}</span></div>
+          <div style="padding: 5px 9px 6px; display: flex; flex-direction: column; gap: 3px; flex-grow: 1;">
+            <span style="font-family: Cinzel, serif; font-size: 16px; font-weight: 700; color: {{t.color}};">{{t.name}}</span>
+            <span style="font-size: 11.5px; line-height: 1.32; flex-grow: 1;">{{t.effect}}</span>
+            <span style="font-size: 10px; color: #4f4940; border-top: 1px solid #d6cfc3; padding-top: 3px;">{{t.ends}}</span>
+          </div>
+        </div>
+      </div>
+    </sc-for>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":794,"height":1123}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const R = '#8E2F22';
+    const d = (name, tag, effect, ends) => ({ name, tag, effect, ends, kind: 'Condition', color: R });
+    return { tokens: [
+      d('Off balance', 'Hard CC', "You can't react to the next attack against you.", 'Ends: after that attack'),
+      d('Stunned', 'Hard CC', "You can't act or react on your next turn.", 'Ends: after your next turn'),
+      d('Slowed', 'Ice', 'Your movement is halved.', 'Ends: after one turn'),
+      d('Jolted', 'Lightning', "You can't react the next time you would take damage.", 'Ends: your next turn, or when hit'),
+      d('Burning', 'Fire', 'Take 1 strain at the start of your next turn.', 'Ends: after it burns (amplified: 3 rounds)'),
+      d('Corroded', 'Acid', 'Roll your equipment dice twice and keep the lower.', 'Ends: end of your next turn'),
+      d('Bleeding', 'Wound', 'Take 1 strain every round.', 'Ends: when you receive any healing'),
+      d('Taunted', 'Not CC', 'You must attack the character who taunted you if you can.', 'Ends: end of your next turn'),
+      d('Asleep', 'Trap', "You can't act or react.", 'Ends: an ally spends an action to wake you, or you take damage'),
+      d('Blinded', 'Smoke', "You can't react, make ranged attacks or cast spells.", 'Ends: end of your next turn'),
+      d('Confused', 'Trap', 'On your next turn, first move d4 squares in a random d4 direction.', 'Ends: after that move'),
+      d('Petrified', 'Trap', "You can't act or react, but you can't be damaged either.", 'Ends: after d4 rounds'),
+      d('Unconscious', 'Trap', "You can't act or react.", 'Ends: after d4 rounds, or an ally spends an action'),
+      d('Dying', 'Lethal', 'You die in 2d[Toughness] rounds. Rounds left: ____', 'Ends: reach a camp or the statue'),
+      d('Impaled', 'Thrown', 'Your movement is halved.', "Ends: the attacker's next turn"),
+      d('Hexed', 'Warlock', 'The next time you take damage, take 1 extra strain.', 'Ends: when it triggers'),
+      d('Cursed', 'Hex archer', 'Each time you take damage, take 1 extra strain.', 'Ends: end of the next round'),
+      d('Silenced', 'Hex archer', "You can't cast spells or speak.", 'Ends: start of your next turn')
+    ] };
+  }
+}
+</script>
+</body>
+</html>

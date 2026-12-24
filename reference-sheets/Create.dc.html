@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Reference: Making a Character</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#ffffff}
+.h{font-family:Cinzel,serif;font-size:14px;font-weight:700;letter-spacing:0.06em;margin:0;border-bottom:2px solid #231f1a;padding-bottom:2px;color:#231f1a}
+.t{width:100%;border-collapse:collapse;font-size:10.9px;line-height:1.3}
+.t th{text-align:left;font-size:9.4px;text-transform:uppercase;letter-spacing:0.05em;color:#4f4940;border-bottom:1px solid #8f8679;padding:2px 4px;font-weight:600}
+.t td{border-bottom:1px solid #ddd6ca;padding:2px 4px;vertical-align:top}
+.t td:first-child{font-weight:600}
+.p{font-size:10.9px;line-height:1.38;margin:0}
+.ul{margin:0;padding-left:16px;font-size:10.9px;line-height:1.38;display:flex;flex-direction:column;gap:2px}
+.ol{margin:0;padding-left:18px;font-size:10.9px;line-height:1.38;display:flex;flex-direction:column;gap:2px}
+.note{font-size:10.9px;line-height:1.38;margin:0;background:#F1ECE3;border-radius:5px;padding:5px 8px}
+</style>
+</helmet>
+<div style="width: 794px; height: 1123px; box-sizing: border-box; padding: 38px 42px; display: flex; flex-direction: column; gap: 10px; font-family: Inter, sans-serif; color: #231f1a; background: #ffffff;">
+  <div style="display: flex; justify-content: space-between; align-items: baseline; border-bottom: 3px double #231f1a; padding-bottom: 6px;">
+    <h1 style="margin: 0; font-family: Cinzel, serif; font-size: 26px; letter-spacing: 0.08em; color: #231f1a;">Making a Character</h1>
+    <span style="font-size: 11px; color: #5c554b; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase;">Player reference 1</span>
+  </div>
+  <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 22px; flex-grow: 1;">
+    <div style="display: flex; flex-direction: column; gap: 7px; min-width: 0;">
+      <h2 class="h">The game</h2>
+      <p class="p">A party of 3–4 players and a Game Master goes down into a dungeon with only what it can carry, and fights its way out through six stages or stays down there forever.</p>
+      <p class="p"><b>You need:</b> a set of dice per player (d4, d6, d8, d10, d12, d20), an 8 × 8 grid for fights, the GM’s stage map, a character sheet per player and a clock, because light burns in real time.</p>
+      <h2 class="h">Six steps</h2>
+      <ol class="ol"><li><b>Choose a class</b> and one of its two aspects.</li><li><b>Choose an ancestry.</b></li><li><b>Set attributes and skills</b> with the starting spread.</li><li><b>Work out your numbers</b>: strain, stamina, wound slots, resource, morale, luck.</li><li><b>Pack your inventory</b>: 8 slots of gear and supplies.</li><li><b>Name your character</b> and decide one thing they want to get out alive for.</li></ol>
+      <h2 class="h">Attributes</h2>
+      <table class="t"><colgroup><col style="width: 32%;"><col style="width: 68%;"></colgroup><tbody><tr><td>Strength</td><td>Hitting with melee weapons</td></tr><tr><td>Agility</td><td>Hitting with ranged and thrown weapons</td></tr><tr><td>Swiftness</td><td>Dodging; the size of your stamina pool</td></tr><tr><td>Toughness</td><td>Shrugging off wounds; the size of your strain pool</td></tr><tr><td>Charisma</td><td>Counterspelling; talking your way past strangers</td></tr><tr><td>Perception</td><td>Spotting traps, secret doors and loot; staying hidden</td></tr></tbody></table>
+      <h2 class="h">Skills</h2>
+      <table class="t"><colgroup><col style="width: 32%;"><col style="width: 68%;"></colgroup><tbody><tr><td>Melee Weapons</td><td>Hitting in melee (with Strength)</td></tr><tr><td>Ranged Weapons</td><td>Hitting at range (with Agility)</td></tr><tr><td>Reaction</td><td>Blocking, parrying and dodging</td></tr><tr><td>Counterspell</td><td>Stopping enemy spells (with Charisma; casters only)</td></tr><tr><td>Awareness</td><td>Spotting traps and secret entrances, searching rooms</td></tr><tr><td>Stealth</td><td>Staying unseen (with Perception)</td></tr></tbody></table>
+      <h2 class="h">Starting spread</h2>
+      <ul class="ul"><li>Every attribute and skill starts at <b>d4</b>.</li><li><b>Attributes:</b> raise by 4 steps in total. <b>Skills:</b> raise by 4 steps in total. Nothing starts above <b>d8</b>.</li><li><b>Growing:</b> +1 step to one attribute at the end of every stage; the Train downtime action gives +1 step to a skill.</li></ul>
+      <h2 class="h">Starting gear</h2>
+      <p class="p">Draft any armor, weapons, shield or focus plus supplies that fit in your slots. Safe kits for your first runs:</p>
+      <table class="t"><colgroup><col style="width: 22%;"><col style="width: 78%;"></colgroup><thead><tr><th>Kit</th><th>Gear</th></tr></thead><tbody><tr><td>Tank</td><td>Heavy armor, shield, one-handed weapon</td></tr><tr><td>Melee</td><td>Medium armor; two one-handed weapons or one two-handed</td></tr><tr><td>Archer</td><td>Medium armor, shortbow, 20 ammunition</td></tr><tr><td>Caster</td><td>Light armor, spellcasting focus</td></tr></tbody></table>
+      <p class="p">Every kit adds 3 rations, 3 torches and 10 bandages.</p>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 7px; min-width: 0;">
+      <h2 class="h">Your numbers</h2>
+      <h2 class="h">Dice</h2>
+      <p class="p">Every stat is a die with five levels. A higher die is better. <b>One step</b> means one level up or down (d6 → d8). A die’s <b>tier</b> is its level as a number.</p>
+      <table class="t"><thead><tr><th>Die</th><th>d4</th><th>d6</th><th>d8</th><th>d10</th><th>d12</th></tr></thead><tbody><tr><td>Tier</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td></tr></tbody></table>
+      <table class="t"><colgroup><col style="width: 32%;"><col style="width: 68%;"></colgroup><tbody><tr><td>Strain pool</td><td>2 + Toughness tier (3–7)</td></tr><tr><td>Stamina pool</td><td>4 + Swiftness tier (5–9); regain 1 per turn (Body classes 2)</td></tr><tr><td>Wound slots</td><td>By role (below)</td></tr><tr><td>Resource</td><td>Your domain’s: faith, balance, mana, corpses or stamina</td></tr><tr><td>Morale</td><td>Starts at +2 (mental die d12)</td></tr><tr><td>Luck</td><td>Starts at d12 (Nature classes have none)</td></tr><tr><td>Movement</td><td>4 squares</td></tr><tr><td>Inventory</td><td>10 slots</td></tr></tbody></table>
+      <h2 class="h">Classes</h2>
+      <p class="p">Your class is a <b>role</b> from an elder god plus a <b>domain</b> from a domain god. Role sets your wound slots; domain gives your resource and domain ability; class gives an ability; your <b>aspect</b> (one of two) changes how you use it.</p>
+      <table class="t"><colgroup><col style="width: 28%;"><col style="width: 24%;"><col style="width: 24%;"><col style="width: 24%;"></colgroup><thead><tr><th></th><th>Tank</th><th>DPS</th><th>Support</th></tr></thead><tbody><tr><td>Elder god</td><td>Preservation</td><td>Ruin</td><td>Creation</td></tr><tr><td>Job</td><td>Hold attention, take hits</td><td>End fights fast</td><td>Heal, protect, empower</td></tr><tr><td>Wound slots<br>(ser / crit / leth)</td><td>3 / 2 / 1</td><td>1 / 1 / 1</td><td>2 / 1 / 1</td></tr><tr><td>Armor</td><td>Any</td><td>Up to medium</td><td>Up to heavy</td></tr><tr><td>Holy</td><td>Paladin</td><td>Crusader</td><td>Priest</td></tr><tr><td>Nature</td><td>Monk</td><td>Shaman</td><td>Druid</td></tr><tr><td>Arcane</td><td>Abjurer</td><td>Wizard</td><td>Bard</td></tr><tr><td>Corruption</td><td>Death Knight</td><td>Warlock</td><td>Plague Doctor</td></tr><tr><td>Body</td><td>Warrior</td><td>Hunter</td><td>Alchemist</td></tr></tbody></table>
+      <p class="p">Spellcasters need a spellcasting focus in hand to cast (the Druid needs none).</p>
+      <h2 class="h">Ancestry</h2>
+      <table class="t"><colgroup><col style="width: 20%;"><col style="width: 38%;"><col style="width: 42%;"></colgroup><thead><tr><th>Ancestry</th><th>Homeland</th><th>Bonus</th></tr></thead><tbody><tr><td>Humans</td><td>Coasts and rivers, rich in gold</td><td>+2 carrying capacity</td></tr><tr><td>Elves</td><td>Forests heavy with old magic</td><td>+1 movement</td></tr><tr><td>Dwarves</td><td>Mountains full of machines</td><td>+1 strain</td></tr><tr><td>Orcs</td><td>Wide plains that feed the world</td><td>+2 stamina</td></tr><tr><td>Undead</td><td>Swamps where souls linger</td><td>One extra rest without food before missed meals cost morale</td></tr></tbody></table>
+    </div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":794,"height":1123}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

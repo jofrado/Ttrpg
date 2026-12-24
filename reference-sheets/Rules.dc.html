@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Reference: Rolls and Combat</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#ffffff}
+.h{font-family:Cinzel,serif;font-size:14px;font-weight:700;letter-spacing:0.06em;margin:0;border-bottom:2px solid #231f1a;padding-bottom:2px;color:#231f1a}
+.t{width:100%;border-collapse:collapse;font-size:11.2px;line-height:1.3}
+.t th{text-align:left;font-size:9.7px;text-transform:uppercase;letter-spacing:0.05em;color:#4f4940;border-bottom:1px solid #8f8679;padding:2px 4px;font-weight:600}
+.t td{border-bottom:1px solid #ddd6ca;padding:2px 4px;vertical-align:top}
+.t td:first-child{font-weight:600}
+.p{font-size:11.2px;line-height:1.38;margin:0}
+.ul{margin:0;padding-left:16px;font-size:11.2px;line-height:1.38;display:flex;flex-direction:column;gap:2px}
+.ol{margin:0;padding-left:18px;font-size:11.2px;line-height:1.38;display:flex;flex-direction:column;gap:2px}
+.note{font-size:11.2px;line-height:1.38;margin:0;background:#F1ECE3;border-radius:5px;padding:5px 8px}
+</style>
+</helmet>
+<div style="width: 794px; height: 1123px; box-sizing: border-box; padding: 38px 42px; display: flex; flex-direction: column; gap: 10px; font-family: Inter, sans-serif; color: #231f1a; background: #ffffff;">
+  <div style="display: flex; justify-content: space-between; align-items: baseline; border-bottom: 3px double #231f1a; padding-bottom: 6px;">
+    <h1 style="margin: 0; font-family: Cinzel, serif; font-size: 26px; letter-spacing: 0.08em; color: #231f1a;">Rolls and Combat</h1>
+    <span style="font-size: 11px; color: #5c554b; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase;">Player reference 3</span>
+  </div>
+  <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 22px; flex-grow: 1;">
+    <div style="display: flex; flex-direction: column; gap: 7px; min-width: 0;">
+      <h2 class="h">The roll</h2>
+      <p class="p">Attribute die + skill die + mental die, against a difficulty or the other side’s roll. Higher wins. Some rolls put a gear die in the attribute slot.</p>
+      <table class="t"><colgroup><col style="width: 34%;"><col style="width: 66%;"></colgroup><thead><tr><th>Roll</th><th>Dice</th></tr></thead><tbody><tr><td>Melee hit</td><td>Strength + Melee Weapons + mental</td></tr><tr><td>Ranged hit</td><td>Agility + Ranged Weapons + mental</td></tr><tr><td>Block</td><td>Shield die + Reaction + mental</td></tr><tr><td>Parry</td><td>Weapon die + Reaction + mental</td></tr><tr><td>Dodge</td><td>Swiftness + Reaction + mental</td></tr><tr><td>Counterspell</td><td>Charisma + Counterspell + mental</td></tr><tr><td>Spot / search</td><td>Perception + Awareness + mental</td></tr><tr><td>Stealth</td><td>Perception + Stealth + mental</td></tr><tr><td>Damage</td><td>Weapon die + d20 (no mental)</td></tr><tr><td>Defense</td><td>Toughness + armor die (no mental)</td></tr><tr><td>Social</td><td>d6 + Charisma (no skill, no mental)</td></tr></tbody></table>
+      <h2 class="h">Turns</h2>
+      <p class="p">Fights happen on an 8 × 8 grid, one room at a time. A player character acts, then an enemy, then a player, until everyone has acted once: a <b>round</b>. Players choose among themselves who goes next. When one side has no one left to act, the other side finishes its turns.</p>
+      <ul class="ul"><li><b>Regain stamina</b> at the start of your turn: 1 (Body classes 2).</li><li><b>Move</b> up to 4 squares; sprint X further for X stamina. Adjacent enemies may follow you for free; if you sprint, they can’t, but each gets a free melee attack.</li><li><b>One action:</b> attack with your weapons (two weapons: one attack with each), cast a spell, use an item, or anything else that takes a moment. Ranged attacks and spells reach anything in the room in line of sight.</li></ul>
+      <h2 class="h">Attacking</h2>
+      <ol class="ol"><li><b>Hit.</b> Roll your hit. A target that doesn’t react is hit automatically.</li><li><b>Reaction.</b> The defender may pay stamina to block, parry or dodge against your hit. Beat it and the attack lands; by how much doesn’t matter.</li><li><b>Damage.</b> Weapon die + d20 vs Toughness + armor die. Fail to beat it and the hit glances off; otherwise the difference sets the damage.</li></ol>
+      <table class="t"><colgroup><col style="width: 45%;"><col style="width: 55%;"></colgroup><thead><tr><th>You beat it by</th><th>Result</th></tr></thead><tbody><tr><td>0 or less</td><td>Glances off</td></tr><tr><td>1–7</td><td>1 strain</td></tr><tr><td>8–11</td><td>Serious wound</td></tr><tr><td>12–15</td><td>Critical wound</td></tr><tr><td>16 or more</td><td>Lethal wound</td></tr></tbody></table>
+      <p class="p">A natural 1 on the d20 never deals damage. A reroll of the damage roll rerolls the weapon die only, unless it says the d20.</p>
+      <h2 class="h">Heavy attacks</h2>
+      <p class="p">Pay 1 stamina per weapon to make a melee attack heavy: roll your weapon die twice and keep the higher, and trigger one of your weapon’s heavy-attack abilities. Heavy attacks can’t be blocked. Ranged weapons have no heavy attacks.</p>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 7px; min-width: 0;">
+      <h2 class="h">Reactions</h2>
+      <p class="p">Every reaction costs stamina. You may react to every attack you can pay for.</p>
+      <table class="t"><colgroup><col style="width: 30%;"><col style="width: 50%;"><col style="width: 20%;"></colgroup><thead><tr><th>Reaction</th><th>Needs</th><th>Stamina</th></tr></thead><tbody><tr><td>Block</td><td>A shield</td><td>1</td></tr><tr><td>Parry</td><td>A melee weapon</td><td>2</td></tr><tr><td>Dodge</td><td>No heavy armor</td><td>3</td></tr></tbody></table>
+      <table class="t"><colgroup><col style="width: 20%;"><col style="width: 24%;"><col style="width: 24%;"><col style="width: 32%;"></colgroup><thead><tr><th>Incoming</th><th>Block</th><th>Parry</th><th>Dodge</th></tr></thead><tbody><tr><td>Melee</td><td>Yes</td><td>Yes</td><td>Yes</td></tr><tr><td>Heavy</td><td>No</td><td>Parry trait only</td><td>Yes; attacker off balance</td></tr><tr><td>Ranged</td><td>Yes (not buckler)</td><td>No</td><td>Yes</td></tr><tr><td>Spell</td><td>No</td><td>No</td><td>No: counterspell only</td></tr></tbody></table>
+      <p class="p">Medium armor: dodging costs +1 stamina. Heavy armor, superheavy armor and tower shields: no dodging.</p>
+      <h2 class="h">Cover</h2>
+      <ul class="ul"><li><b>Partial:</b> a barrel, crate, low wall or another character between the target and a ranged attacker. Ranged and thrown hits roll twice and keep the lower. Melee from next to the target ignores it.</li><li><b>Full:</b> a pillar, statue, wall or tower shield that blocks line of sight. The target can’t be shot or targeted by spells.</li><li>Spells ignore partial cover but need line of sight.</li></ul>
+      <h2 class="h">Conditions</h2>
+      <table class="t"><colgroup><col style="width: 30%;"><col style="width: 70%;"></colgroup><tbody><tr><td>Off balance</td><td>Can’t react to the next attack against you</td></tr><tr><td>Stunned</td><td>Can’t act or react on your next turn</td></tr><tr><td>Slowed</td><td>Movement halved for a turn</td></tr><tr><td>Jolted</td><td>Can’t react the next time you would take damage</td></tr><tr><td>Burning</td><td>1 strain at the start of your next turn</td></tr><tr><td>Corroded</td><td>Reroll your equipment dice, keep the lower</td></tr><tr><td>Bleeding</td><td>1 strain per round until any healing treats it</td></tr><tr><td>Impaled</td><td>Half movement until the attacker’s next turn</td></tr><tr><td>Taunted</td><td>Must attack the taunter if you can</td></tr><tr><td>Asleep</td><td>Can’t act or react until an ally spends an action to wake you, or you take damage</td></tr><tr><td>Blinded</td><td>Can’t react, shoot or cast until the end of your next turn</td></tr><tr><td>Confused</td><td>Next turn, first move d4 squares in a random direction</td></tr><tr><td>Petrified</td><td>Can’t act or react, but can’t be hurt, for d4 rounds</td></tr><tr><td>Unconscious</td><td>Can’t act or react for d4 rounds, or until an ally wakes you</td></tr><tr><td>Blessed, hexed, cursed</td><td>See the ability that caused it</td></tr></tbody></table>
+      <p class="p">Every marked wound gives a penalty to all your rolls: serious −1, critical −2, lethal −3.</p>
+      <p class="note"><b>Hard crowd control</b> takes control away from a target: stunned, off balance, commanded, an action cancelled, shoved by Disruption. Taunts are not hard crowd control. Bosses ignore it; instead, the next damage they take is one level worse (no stacking).</p>
+    </div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":794,"height":1123}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

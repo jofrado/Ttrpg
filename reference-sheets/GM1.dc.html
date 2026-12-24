@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Reference: Dungeon and Enemies</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#ffffff}
+.h{font-family:Cinzel,serif;font-size:14px;font-weight:700;letter-spacing:0.06em;margin:0;border-bottom:2px solid #6B1F1F;padding-bottom:2px;color:#231f1a}
+.t{width:100%;border-collapse:collapse;font-size:11.8px;line-height:1.3}
+.t th{text-align:left;font-size:10.3px;text-transform:uppercase;letter-spacing:0.05em;color:#4f4940;border-bottom:1px solid #8f8679;padding:2px 4px;font-weight:600}
+.t td{border-bottom:1px solid #ddd6ca;padding:2px 4px;vertical-align:top}
+.t td:first-child{font-weight:600}
+.p{font-size:11.8px;line-height:1.38;margin:0}
+.ul{margin:0;padding-left:16px;font-size:11.8px;line-height:1.38;display:flex;flex-direction:column;gap:2px}
+.ol{margin:0;padding-left:18px;font-size:11.8px;line-height:1.38;display:flex;flex-direction:column;gap:2px}
+.note{font-size:11.8px;line-height:1.38;margin:0;background:#F4E6E3;border-radius:5px;padding:5px 8px}
+</style>
+</helmet>
+<div style="width: 794px; height: 1123px; box-sizing: border-box; padding: 38px 42px; display: flex; flex-direction: column; gap: 10px; font-family: Inter, sans-serif; color: #231f1a; background: #ffffff;">
+  <div style="display: flex; justify-content: space-between; align-items: baseline; border-bottom: 3px double #6B1F1F; padding-bottom: 6px;">
+    <h1 style="margin: 0; font-family: Cinzel, serif; font-size: 26px; letter-spacing: 0.08em; color: #6B1F1F;">Dungeon and Enemies</h1>
+    <span style="font-size: 11px; color: #5c554b; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase;">GM reference 1</span>
+  </div>
+  <div style="display: flex; flex-direction: column; gap: 6px;">
+    <h2 class="h">Enemy roster</h2>
+    <table class="t"><colgroup><col style="width: 9%;"><col style="width: 6%;"><col style="width: 14%;"><col style="width: 11%;"><col style="width: 5%;"><col style="width: 17%;"><col style="width: 8%;"><col style="width: 14%;"><col style="width: 8%;"><col style="width: 8%;"></colgroup><thead><tr><th>Enemy</th><th>Threat</th><th>Gear</th><th>Strain / ser / crit / leth</th><th>Move</th><th>Attack: hit · damage</th><th>Defense</th><th>Reaction</th><th>Spot</th><th>Counter</th></tr></thead><tbody><tr><td>Grunt</td><td>1</td><td>Medium d8, short sword d6</td><td>2 / 1 / 1 / —</td><td>4</td><td>d4 + d4 · d6 + d20</td><td>d4 + d8</td><td>None</td><td>d4 + d4</td><td>d4 + d4</td></tr><tr><td>Agile</td><td>2</td><td>Light d6, 2 short swords d6</td><td>3 / 1 / — / —</td><td>6</td><td>Two attacks: d4 + d4 · d6 + d20</td><td>d4 + d6</td><td>Dodge (d6 + d6), once per turn, 3 per fight</td><td>d10 + d10</td><td>d6 + d6</td></tr><tr><td>Marksman</td><td>2</td><td>Light d6, shortbow d8, club d8</td><td>1 / 1 / — / —</td><td>4</td><td>Bow: d4 + d4 · d8 + d20; club: d4 + d6 · d8 + d20</td><td>d4 + d6</td><td>Parry (d6 + d8)</td><td>d12 + d12</td><td>d8 + d8</td></tr><tr><td>Brute</td><td>4</td><td>Heavy d10, shield d8, club d8</td><td>4 / 2 / 1 / —</td><td>4</td><td>Heavy attacks only: d6 + d6 · d8 + d20</td><td>d6 + d10</td><td>Block (d6 + d8)</td><td>d6 + d6</td><td>d6 + d6</td></tr><tr><td>Elite</td><td>12</td><td>Medium d8, long sword d10</td><td>8 / 3 / 2 / 1</td><td>4</td><td>An attack, then a heavy attack: d8 + d8 · d10 + d20</td><td>d8 + d8</td><td>Parries melee and heavy (d8 + d10); dodges ranged (d8 + d8)</td><td>d8 + d8</td><td>d10 + d10</td></tr></tbody></table>
+    <p class="p">Hit, reaction, spotting and counterspell rolls add the threat die. Damage and defense rolls don’t.</p>
+  </div>
+  <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 22px; flex-grow: 1;">
+    <div style="display: flex; flex-direction: column; gap: 8px; min-width: 0;">
+      <h2 class="h">Building a dungeon</h2>
+      <ul class="ul"><li>Generate all six stages from one seed with the Dungeon Stage Generator. Print each stage for yourself; players only see what their light reveals.</li><li><b>Rooms:</b> 10–15 per stage. The entrance room is empty. One abandoned campsite and d4 special rooms (1 armory, 2 kitchen, 3 forge, 4 storage); stage 4 holds the statue.</li><li><b>Way down:</b> in the boss chamber on stages 2 and 4, otherwise in a normal room, always in the far half. On stages 1, 3 and 5, a 5–6 on a d6 adds a hidden way down.</li><li><b>Enemies:</b> each stage spends a threat budget (30 in the desert) on groups, one group per room. Elites stand alone.</li><li><b>Traps:</b> d4 + 2 per stage, in corridors.</li></ul>
+      <h2 class="h">Threat die</h2>
+      <p class="p">Enemies use no stamina or morale. Every enemy roll adds the stage’s <b>threat die</b> instead of a mental die (never on damage rolls).</p>
+      <table class="t"><thead><tr><th>Stage</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th></tr></thead><tbody><tr><td>Threat</td><td>d4</td><td>d6</td><td>d8</td><td>d10</td><td>d12</td><td>d12</td></tr></tbody></table>
+      <h2 class="h">Enemy casters</h2>
+      <p class="p">On a 1 on a d6, one enemy in a group is a caster. It knows one spell costing up to 5 (cast twice if it costs 2 or less, once otherwise) and can counterspell once.</p>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 8px; min-width: 0;">
+      <h2 class="h">Running enemies</h2>
+      <p class="p">Enemies act between the players’ turns, one at a time. They want to live and want the party dead: they use cover and react whenever their limits allow. A taunted enemy must attack its taunter if it can.</p>
+      <table class="t"><colgroup><col style="width: 24%;"><col style="width: 76%;"></colgroup><thead><tr><th>Enemy</th><th>How to run it</th></tr></thead><tbody><tr><td>Grunt</td><td>The numbers. Walks at the nearest character and attacks every turn; never reacts or retreats. Grunts crowd one target to box it in and shield the others.</td></tr><tr><td>Agile</td><td>The flanker. Uses its 6 movement to slip past the front line to casters, archers and the wounded. Attacks twice; saves its 3 dodges for big hits. Repositions if a tank engages it.</td></tr><tr><td>Marksman</td><td>The sniper. Keeps its distance behind cover or allies; shoots whoever is exposed, preferring the weakest armor. Clubs and parries only when reached.</td></tr><tr><td>Brute</td><td>The wall. Moves slowly toward the toughest character, blocks everything it can, swings only heavy attacks. Holds doorways and corridors to split the party.</td></tr><tr><td>Elite</td><td>The duelist. Picks one strong opponent and fights them to the end: an attack, then a heavy attack every turn, parrying melee and dodging arrows.</td></tr><tr><td>Caster</td><td>The priority target. Stays at the back, casts at the biggest group it can reach, saves its counterspell for the party’s most dangerous spell.</td></tr><tr><td>Hostile stranger</td><td>Fights as its stat block (agile or grunt) but flees when badly wounded, and may come back later.</td></tr></tbody></table>
+    </div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":794,"height":1123}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

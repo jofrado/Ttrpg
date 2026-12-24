@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Reference: Bosses</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#ffffff}
+.h{font-family:Cinzel,serif;font-size:14px;font-weight:700;letter-spacing:0.06em;margin:0;border-bottom:2px solid #6B1F1F;padding-bottom:2px;color:#231f1a}
+.t{width:100%;border-collapse:collapse;font-size:11.4px;line-height:1.3}
+.t th{text-align:left;font-size:9.9px;text-transform:uppercase;letter-spacing:0.05em;color:#4f4940;border-bottom:1px solid #8f8679;padding:2px 4px;font-weight:600}
+.t td{border-bottom:1px solid #ddd6ca;padding:2px 4px;vertical-align:top}
+.t td:first-child{font-weight:600}
+.p{font-size:11.4px;line-height:1.38;margin:0}
+.ul{margin:0;padding-left:16px;font-size:11.4px;line-height:1.38;display:flex;flex-direction:column;gap:2px}
+.ol{margin:0;padding-left:18px;font-size:11.4px;line-height:1.38;display:flex;flex-direction:column;gap:2px}
+.note{font-size:11.4px;line-height:1.38;margin:0;background:#F4E6E3;border-radius:5px;padding:5px 8px}
+</style>
+</helmet>
+<div style="width: 794px; height: 1123px; box-sizing: border-box; padding: 38px 42px; display: flex; flex-direction: column; gap: 10px; font-family: Inter, sans-serif; color: #231f1a; background: #ffffff;">
+  <div style="display: flex; justify-content: space-between; align-items: baseline; border-bottom: 3px double #6B1F1F; padding-bottom: 6px;">
+    <h1 style="margin: 0; font-family: Cinzel, serif; font-size: 26px; letter-spacing: 0.08em; color: #6B1F1F;">Bosses</h1>
+    <span style="font-size: 11px; color: #5c554b; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase;">GM reference 3</span>
+  </div>
+  <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 22px; flex-grow: 1;">
+    <div style="display: flex; flex-direction: column; gap: 7px; min-width: 0;">
+      <h2 class="h">How bosses work</h2>
+      <ul class="ul"><li>The desert’s bosses are pharaohs, each claiming to be one elder god reborn. Each run faces all three, one per boss stage, in random order: tier 3 on stage 2, tier 2 on stage 4, tier 1 on stage 6.</li><li><b>Three turns per round</b>, spread between the players’ turns, whatever the party size. Each turn performs the next step of its six-step cycle.</li><li><b>Threat die:</b> d6 at tier 3, d10 at tier 2, d12 at tier 1.</li><li><b>Aggro:</b> the first character to damage the boss holds it and usually keeps it; taunts can take it. If the holder falls, nobody has aggro until someone damages the boss again; aggro steps do nothing meanwhile.</li><li><b>No wound penalties.</b></li><li><b>Immune to hard crowd control:</b> it ignores the effect, but the next damage it takes (from anyone) is one level worse. No stacking. Taunts work normally.</li><li>Boss spells can’t be counterspelled. Every serious or worse wound on a boss leaves a corpse.</li></ul>
+      <table class="t"><colgroup><col style="width: 30%;"><col style="width: 35%;"><col style="width: 35%;"></colgroup><thead><tr><th>Boss health</th><th>3 players</th><th>4 players</th></tr></thead><tbody><tr><td>Khaemwast (warden)</td><td>3 / 2 / 1 wounds, 9 strain</td><td>8 / 5 / 3 wounds, 12 strain</td></tr><tr><td>Ankhesset (archer)</td><td>2 / 1 / 1 wounds, 9 strain</td><td>5 / 3 / 3 wounds, 12 strain</td></tr><tr><td>Nebekhet (mage)</td><td>1 / 1 / 1 wounds, 9 strain</td><td>4 / 4 / 4 wounds, 12 strain</td></tr></tbody></table>
+      <p class="p">Wounds are serious / critical / lethal.</p>
+      <div style="border: 2px solid #6B1F1F; border-radius: 8px; padding: 7px 10px; display: flex; flex-direction: column; gap: 5px;">
+<div style="display: flex; justify-content: space-between; align-items: baseline;"><span style="font-family: Cinzel, serif; font-weight: 700; font-size: 16px; color: #6B1F1F;">Nebekhet the Storm-Crowned</span><span style="font-size: 10.5px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #5c554b;">Pharaoh of Ruin · sand mage</span></div>
+<p class="p"><i>A mummified king crowned in crackling copper, who claimed to be Ruin reborn.</i> Light armor (d6); can’t dodge, block or parry. All his attacks are spells. <b>Opens:</b> <i>“I ended kingdoms older than your gods. Kneel, and be ended.”</i> <b>Falls:</b> <i>“Ruin… does not… end…”</i></p>
+<table class="t"><colgroup><col style="width: 12%;"><col style="width: 88%;"></colgroup><thead><tr><th>Step</th><th>Action</th></tr></thead><tbody><tr><td>1</td><td><b>Lash of Heaven</b> (lightning bolt) on the aggro holder, who is jolted. <i>“Kneel!”</i></td></tr><tr><td>2</td><td><b>The Hungry Wind</b> (sandstorm) on a random character: for 2 rounds, at the start of each of their turns it deals strain to them and everyone next to them. <i>“The desert remembers you.”</i></td></tr><tr><td>3</td><td><b>Lash of Heaven</b> on the aggro holder. <i>“You were made to break.”</i></td></tr><tr><td>4</td><td><b>Red Sun</b> (firebolt) at every character. <i>“Burn, as my enemies burned.”</i></td></tr><tr><td>5</td><td><b>Lash of Heaven</b> on the aggro holder. <i>“Again!”</i></td></tr><tr><td>6</td><td><b>The Noon Throne</b> (searing heat): a 4 × 4 corner of the room burns until the end of the next round; anyone inside when it’s cast or starting a turn there takes strain (once per round each). <i>“Here, the sun answers to me.”</i></td></tr></tbody></table>
+<table class="t"><thead><tr><th>Tier</th><th>Tough</th><th>Lash</th><th>Wind</th><th>Red Sun</th><th>Throne</th></tr></thead><tbody><tr><td>3</td><td>d6</td><td>2</td><td>1</td><td>1</td><td>1</td></tr><tr><td>2</td><td>d8</td><td>2</td><td>1</td><td>1 + burning</td><td>2</td></tr><tr><td>1</td><td>d10</td><td>2</td><td>2</td><td>1 + burning</td><td>2</td></tr></tbody></table>
+</div>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 7px; min-width: 0;">
+      <div style="border: 2px solid #6B1F1F; border-radius: 8px; padding: 7px 10px; display: flex; flex-direction: column; gap: 5px;">
+<div style="display: flex; justify-content: space-between; align-items: baseline;"><span style="font-family: Cinzel, serif; font-weight: 700; font-size: 16px; color: #6B1F1F;">Khaemwast the Undying Wall</span><span style="font-size: 10.5px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #5c554b;">Pharaoh of Preservation · warden</span></div>
+<p class="p"><i>A giant mummy in bronze plate who claimed to be Preservation reborn.</i> Heavy armor (d10), polearm (Reach, Power); can’t block, dodge or parry. <b>Opens:</b> <i>“Nothing I have kept has ever been lost. You will not be the first.”</i> <b>Falls:</b> <i>“Hold… the line…”</i></p>
+<table class="t"><colgroup><col style="width: 12%;"><col style="width: 88%;"></colgroup><thead><tr><th>Step</th><th>Action</th></tr></thead><tbody><tr><td>1</td><td><b>Sceptre of Judgement</b> (attack) on the aggro holder. <i>“Stand trial.”</i></td></tr><tr><td>2</td><td><b>Raise the Faithful</b> (d3 monoliths): obelisks with 2 strain and 1 serious slot (Toughness d4, armor d8) that don’t act. <i>“Rise, my people. Hold the line.”</i></td></tr><tr><td>3</td><td><b>Sceptre of Judgement</b> on the aggro holder. <i>“The sentence stands.”</i></td></tr><tr><td>4</td><td><b>Weight of Ages</b> (heavy attack) on the aggro holder. <i>“A thousand years presses on you.”</i></td></tr><tr><td>5</td><td><b>The Flood</b> (sweep): attack everyone within reach. <i>“The river takes what it is owed.”</i></td></tr><tr><td>6</td><td><b>Eternal Tithe</b> (drain): every standing obelisk crumbles, and he heals 2 strain for each. <i>“Give me your years.”</i></td></tr></tbody></table>
+<table class="t"><thead><tr><th>Tier</th><th>Strength</th><th>Melee</th><th>Toughness</th><th>Polearm</th></tr></thead><tbody><tr><td>3</td><td>d4</td><td>d6</td><td>d6</td><td>d6</td></tr><tr><td>2</td><td>d8</td><td>d8</td><td>d8</td><td>d8</td></tr><tr><td>1</td><td>d10</td><td>d10</td><td>d10</td><td>d10</td></tr></tbody></table>
+<p class="p">Breaking obelisks before step 6 denies his healing. Obelisks leave no corpses.</p>
+</div>
+      <div style="border: 2px solid #6B1F1F; border-radius: 8px; padding: 7px 10px; display: flex; flex-direction: column; gap: 5px;">
+<div style="display: flex; justify-content: space-between; align-items: baseline;"><span style="font-family: Cinzel, serif; font-weight: 700; font-size: 16px; color: #6B1F1F;">Ankhesset, Mother of Names</span><span style="font-size: 10.5px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #5c554b;">Pharaoh of Creation · archer</span></div>
+<p class="p"><i>A mummified queen with a reed bow who claimed to be Creation reborn; she shaped her people from clay.</i> Medium armor (d8) and a bow; no reactions. Bow shots pick a random target. <b>Opens:</b> <i>“Everything in this city, I made. I can unmake you just as easily.”</i> <b>Falls:</b> <i>“Write… my name…”</i></p>
+<table class="t"><colgroup><col style="width: 12%;"><col style="width: 88%;"></colgroup><thead><tr><th>Step</th><th>Action</th></tr></thead><tbody><tr><td>1</td><td><b>Reed Arrow</b> (bow shot) at a random character. <i>“Hold still.”</i></td></tr><tr><td>2</td><td><b>Shape from Clay</b> (summon a grunt), if none of hers is standing. <i>“Wake, child. Serve.”</i></td></tr><tr><td>3</td><td><b>Harvest of Reeds</b> (volley): one bow shot at every character. <i>“So many of you. So few will remain.”</i></td></tr><tr><td>4</td><td><b>Unwriting</b> (curse) on every character: until the end of the next round, they take 1 extra strain whenever damaged. <i>“I strike your names from the walls.”</i></td></tr><tr><td>5</td><td><b>Reed Arrow</b> at a random character. <i>“There.”</i></td></tr><tr><td>6</td><td><b>Seal of the Scribe</b> (mass silence): nobody in the room can cast spells or speak until their next turn. <i>“Hush. Only I speak here.”</i></td></tr></tbody></table>
+<table class="t"><thead><tr><th>Tier</th><th>Agility</th><th>Ranged</th><th>Toughness</th><th>Bow</th></tr></thead><tbody><tr><td>3</td><td>d4</td><td>d6</td><td>d6</td><td>d4</td></tr><tr><td>2</td><td>d8</td><td>d8</td><td>d8</td><td>d8</td></tr><tr><td>1</td><td>d10</td><td>d10</td><td>d10</td><td>d12</td></tr></tbody></table>
+</div>
+    </div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":794,"height":1123}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

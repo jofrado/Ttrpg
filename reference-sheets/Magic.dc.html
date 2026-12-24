@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Reference: Magic and Health</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#ffffff}
+.h{font-family:Cinzel,serif;font-size:15px;font-weight:700;letter-spacing:0.06em;margin:0;border-bottom:2px solid #231f1a;padding-bottom:2px;color:#231f1a}
+.t{width:100%;border-collapse:collapse;font-size:12.7px;line-height:1.3}
+.t th{text-align:left;font-size:11.2px;text-transform:uppercase;letter-spacing:0.05em;color:#4f4940;border-bottom:1px solid #8f8679;padding:2px 4px;font-weight:600}
+.t td{border-bottom:1px solid #ddd6ca;padding:2px 4px;vertical-align:top}
+.t td:first-child{font-weight:600}
+.p{font-size:12.7px;line-height:1.38;margin:0}
+.ul{margin:0;padding-left:16px;font-size:12.7px;line-height:1.38;display:flex;flex-direction:column;gap:2px}
+.ol{margin:0;padding-left:18px;font-size:12.7px;line-height:1.38;display:flex;flex-direction:column;gap:2px}
+.note{font-size:12.7px;line-height:1.38;margin:0;background:#F1ECE3;border-radius:5px;padding:5px 8px}
+</style>
+</helmet>
+<div style="width: 794px; height: 1123px; box-sizing: border-box; padding: 38px 42px; display: flex; flex-direction: column; gap: 10px; font-family: Inter, sans-serif; color: #231f1a; background: #ffffff;">
+  <div style="display: flex; justify-content: space-between; align-items: baseline; border-bottom: 3px double #231f1a; padding-bottom: 6px;">
+    <h1 style="margin: 0; font-family: Cinzel, serif; font-size: 26px; letter-spacing: 0.08em; color: #231f1a;">Magic and Health</h1>
+    <span style="font-size: 11px; color: #5c554b; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase;">Player reference 6</span>
+  </div>
+  <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 22px; flex-grow: 1;">
+    <div style="display: flex; flex-direction: column; gap: 9px; min-width: 0;">
+      <h2 class="h">Spells</h2>
+      <ul class="ul"><li>Spells never miss and need no roll. They can’t be blocked, parried or dodged: only a counterspell stops them.</li><li>Pay with your domain resource (faith, balance, mana or corpses). Casting takes your action.</li><li>Casters need a focus in hand (the Druid needs none). Spells need line of sight and ignore partial cover.</li></ul>
+      <h2 class="h">Building an elemental spell</h2>
+      <p class="p">Shamans (Elements) and Wizards build spells from parts. The base spell costs <b>1</b> and deals <b>1 strain</b> to one enemy. Pick an element, then add any modifiers you can pay for.</p>
+      <table class="t"><colgroup><col style="width: 26%;"><col style="width: 24%;"><col style="width: 50%;"></colgroup><thead><tr><th>Modifier</th><th>Cost</th><th>Effect</th></tr></thead><tbody><tr><td>+1 target</td><td>1</td><td>Hits one more enemy</td></tr><tr><td>+1 strain</td><td>1 per target</td><td>Each target takes 1 more strain</td></tr><tr><td>+1 sustain</td><td>1</td><td>The spell casts again next turn</td></tr><tr><td>Amplify</td><td>2</td><td>The element’s stronger effect</td></tr></tbody></table>
+      <table class="t"><colgroup><col style="width: 18%;"><col style="width: 46%;"><col style="width: 36%;"></colgroup><thead><tr><th>Element</th><th>Effect</th><th>Amplified</th></tr></thead><tbody><tr><td>Fire</td><td>Burning: 1 strain at the start of the target’s next turn</td><td>Burning lasts 3 rounds</td></tr><tr><td>Ice</td><td>Slowed: movement halved for a turn</td><td>Stunned instead</td></tr><tr><td>Lightning</td><td>Jolted: can’t react the next time it takes damage</td><td>Jolted, and +3 targets for free</td></tr><tr><td>Acid</td><td>Corroded until the end of its next turn</td><td>Corroded, and one of its gear pieces breaks</td></tr></tbody></table>
+      <p class="note"><i>Example:</i> fire at two enemies, 2 strain each: 1 (base) + 1 (target) + 2 (strain, 1 per target) = <b>4</b>.</p>
+      <h2 class="h">Counterspells</h2>
+      <p class="p">Only classes that say so can counterspell. When an enemy casts, you may react:</p>
+      <ol class="ol"><li><b>Pay</b> half the spell’s cost, rounded up, from your own resource. It’s spent either way.</li><li><b>Roll</b> Charisma + Counterspell + mental against 10 + the spell’s cost. Beat it and the spell fails.</li></ol>
+      <table class="t"><thead><tr><th>Spell cost</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th></tr></thead><tbody><tr><td>You pay</td><td>1</td><td>1</td><td>2</td><td>2</td><td>3</td></tr><tr><td>Difficulty</td><td>11</td><td>12</td><td>13</td><td>14</td><td>15</td></tr></tbody></table>
+      <p class="p">Arcane classes may reroll a failed counterspell for free. Boss spells can’t be counterspelled.</p>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 9px; min-width: 0;">
+      <h2 class="h">Health</h2>
+      <table class="t"><colgroup><col style="width: 20%;"><col style="width: 44%;"><col style="width: 36%;"></colgroup><thead><tr><th>Layer</th><th>What it is</th><th>Size</th></tr></thead><tbody><tr><td>Strain</td><td>Bruises, cuts, exhaustion</td><td>2 + Toughness tier</td></tr><tr><td>Serious</td><td>Real injuries; −1 to all rolls each</td><td>Tank 3 · DPS 1 · Support 2</td></tr><tr><td>Critical</td><td>Bad injuries; −2 each</td><td>Tank 2 · DPS 1 · Support 1</td></tr><tr><td>Lethal</td><td>You are dying; −3</td><td>1</td></tr></tbody></table>
+      <ul class="ul"><li><b>Taking damage:</b> strain fills first. Strain beyond your pool becomes a serious wound.</li><li>When a wound lands and every slot of that level is marked, the next level up is marked instead.</li><li>A lethal wound with your lethal slot already marked <b>kills you</b>.</li><li><b>Armor</b> adds one bonus slot of its tier; when it absorbs a wound, the armor drops one tier.</li><li>Penalties from every marked wound stack.</li></ul>
+      <h2 class="h">Dying</h2>
+      <p class="p">When your lethal slot is marked you are dying. Roll <b>2d[Toughness]</b>: you die in that many rounds (the dungeon counts rounds even while you walk). Only reaching a <b>camp</b> or the <b>statue</b> stabilizes you and ends the condition.</p>
+      <h2 class="h">Healing and scars</h2>
+      <p class="p">Strain heals easily. A healed wound leaves its slot <b>scarred</b>: no penalty, but a new wound in a scarred slot can’t be healed until the scar is gone. Removing a scar takes a downtime action.</p>
+      <table class="t"><colgroup><col style="width: 36%;"><col style="width: 64%;"></colgroup><thead><tr><th>Way to heal</th><th>What it does</th></tr></thead><tbody><tr><td>Bandage</td><td>1 strain; 3 heal a serious wound at a camp during downtime</td></tr><tr><td>Class abilities, potions</td><td>See the class sheets</td></tr><tr><td>Resting</td><td>After downtime, regain half a Toughness roll (rounded up) in strain</td></tr><tr><td>The statue (stage 4)</td><td>Heals a character or brings a fallen one back</td></tr></tbody></table>
+      <p class="p">Any healing stops bleeding. Healing deep wounds is rare and expensive.</p>
+      <h2 class="h">Carrying the fallen</h2>
+      <p class="p">A fallen ally’s body takes <b>4 inventory slots</b>. Bring them to the statue and they may live again. An ally revived: +3 morale.</p>
+    </div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":794,"height":1123}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

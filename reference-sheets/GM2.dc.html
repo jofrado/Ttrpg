@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Reference: Traps, Encounters, Loot</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#ffffff}
+.h{font-family:Cinzel,serif;font-size:14px;font-weight:700;letter-spacing:0.06em;margin:0;border-bottom:2px solid #6B1F1F;padding-bottom:2px;color:#231f1a}
+.t{width:100%;border-collapse:collapse;font-size:12.8px;line-height:1.3}
+.t th{text-align:left;font-size:11.3px;text-transform:uppercase;letter-spacing:0.05em;color:#4f4940;border-bottom:1px solid #8f8679;padding:2px 4px;font-weight:600}
+.t td{border-bottom:1px solid #ddd6ca;padding:2px 4px;vertical-align:top}
+.t td:first-child{font-weight:600}
+.p{font-size:12.8px;line-height:1.38;margin:0}
+.ul{margin:0;padding-left:16px;font-size:12.8px;line-height:1.38;display:flex;flex-direction:column;gap:2px}
+.ol{margin:0;padding-left:18px;font-size:12.8px;line-height:1.38;display:flex;flex-direction:column;gap:2px}
+.note{font-size:12.8px;line-height:1.38;margin:0;background:#F4E6E3;border-radius:5px;padding:5px 8px}
+</style>
+</helmet>
+<div style="width: 794px; height: 1123px; box-sizing: border-box; padding: 38px 42px; display: flex; flex-direction: column; gap: 10px; font-family: Inter, sans-serif; color: #231f1a; background: #ffffff;">
+  <div style="display: flex; justify-content: space-between; align-items: baseline; border-bottom: 3px double #6B1F1F; padding-bottom: 6px;">
+    <h1 style="margin: 0; font-family: Cinzel, serif; font-size: 26px; letter-spacing: 0.08em; color: #6B1F1F;">Traps, Encounters, Loot</h1>
+    <span style="font-size: 11px; color: #5c554b; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase;">GM reference 2</span>
+  </div>
+  <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 22px; flex-grow: 1;">
+    <div style="display: flex; flex-direction: column; gap: 9px; min-width: 0;">
+      <h2 class="h">Traps</h2>
+      <p class="p">Keep the players’ spotting totals. At a trap, compare the next stored total with its difficulty: meet it and they spot it; miss it and it triggers. The victim reacts as listed against the same difficulty. Then that player rolls a fresh total for you.</p>
+      <table class="t"><thead><tr><th>Tier</th><th>1</th><th>2</th><th>3</th></tr></thead><tbody><tr><td>Difficulty</td><td>8 + threat</td><td>11 + threat</td><td>14 + threat</td></tr></tbody></table>
+      <table class="t"><colgroup><col style="width: 8%;"><col style="width: 28%;"><col style="width: 9%;"><col style="width: 30%;"><col style="width: 25%;"></colgroup><thead><tr><th>d12</th><th>Trap</th><th>Tier</th><th>On a hit</th><th>React by</th></tr></thead><tbody><tr><td>1</td><td>Crossbow</td><td>1</td><td>2 strain</td><td>Dodge, block</td></tr><tr><td>2</td><td>Hail of needles</td><td>1</td><td>2 strain, asleep</td><td>Dodge, block</td></tr><tr><td>3</td><td>Toxic gas</td><td>1</td><td>2 strain, stunned</td><td>Dodge</td></tr><tr><td>4</td><td>Barbed net</td><td>1</td><td>2 strain, slowed</td><td>Dodge</td></tr><tr><td>5</td><td>Rolling boulder</td><td>2</td><td>Serious</td><td>Dodge</td></tr><tr><td>6</td><td>Slicing blade</td><td>2</td><td>Serious, asleep</td><td>Dodge, parry</td></tr><tr><td>7</td><td>Spiked pit</td><td>2</td><td>Serious, stunned</td><td>Dodge</td></tr><tr><td>8</td><td>Javelin</td><td>2</td><td>Serious, confused</td><td>Dodge, block</td></tr><tr><td>9</td><td>Magical glyph</td><td>3</td><td>Critical</td><td>Dodge, counter</td></tr><tr><td>10</td><td>Blast of fire</td><td>3</td><td>Critical, burning</td><td>Dodge, counter</td></tr><tr><td>11</td><td>Falling block</td><td>3</td><td>Critical, unconscious</td><td>Dodge</td></tr><tr><td>12</td><td>Cursed statue</td><td>3</td><td>Critical, petrified</td><td>Counter</td></tr></tbody></table>
+      <p class="p"><b>Triggers (d12):</b> 1 tripwire · 2 pressure plate · 3 loose tile · 4 switch · 5 cracked stair · 6 carved face · 7 light sensor · 8 lever · 9 spoken word · 10 hooked thread · 11 removing an object · 12 casting a spell.</p>
+      <h2 class="h">Random encounters</h2>
+      <p class="p">At the start of every round, roll a d6; on a 6, someone wanders into the nearest empty room. The stage’s danger sets who (d6):</p>
+      <table class="t"><colgroup><col style="width: 28%;"><col style="width: 72%;"></colgroup><thead><tr><th>Danger</th><th>Who (d6)</th></tr></thead><tbody><tr><td>Unsafe (1–2)</td><td>1–2 scholar · 3–4 merchant · 5–6 adventurer</td></tr><tr><td>Risky (3–4)</td><td>1 scholar · 2 merchant · 3 adventurer · 4–6 grunt</td></tr><tr><td>Deadly (5)</td><td>1–3 agile · 4–6 grunt</td></tr></tbody></table>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 9px; min-width: 0;">
+      <p class="p"><b>Secret entrances:</b> difficulty 11 + threat die, checked like a trap as the party passes. A missed one can be found by searching its wall (Perception + Awareness + mental, same difficulty).</p>
+      <p class="p">Grunts and agiles are always hostile. Anyone else rolls <b>Doing (2d6):</b> 2–4 hunting · 5–6 eating · 7–8 building · 9–10 socializing · 11 guarding · 12 sleeping.<br><b>Attitude:</b> the party’s speaker rolls d6 + Charisma.</p>
+      <table class="t"><colgroup><col style="width: 22%;"><col style="width: 30%;"><col style="width: 26%;"><col style="width: 22%;"></colgroup><thead><tr><th>Attitude</th><th>Adventurer</th><th>Scholar</th><th>Merchant</th></tr></thead><tbody><tr><td>Hostile (7−)</td><td>Attacks (agile)</td><td>Attacks (grunt)</td><td>Attacks (grunt)</td></tr><tr><td>Suspicious (8–9)</td><td>Tries to rob a ration, flees if fought</td><td>Runs away</td><td>Trades 3 for 1</td></tr><tr><td>Neutral (10)</td><td>Asks for a ration and a bandage; if given, returns 1 random item</td><td>Names the nearest special room</td><td>Trades 2 for 1</td></tr><tr><td>Curious (11–12)</td><td>Asks for a torch; if given, returns 2 rations</td><td>Points out the nearest trap</td><td>Trades 1 for 1</td></tr><tr><td>Friendly (13+)</td><td>Gives a ration; +1 morale</td><td>Shows the nearest way down</td><td>Gives 1 item free</td></tr></tbody></table>
+      <p class="p">Merchants sell anything but weapons, armor and shields, and won’t take broken gear.</p>
+      <h2 class="h">Loot tables</h2>
+      <table class="t"><colgroup><col style="width: 20%;"><col style="width: 10%;"><col style="width: 70%;"></colgroup><thead><tr><th>Room</th><th>Die</th><th>Finds</th></tr></thead><tbody><tr><td>Kitchen</td><td>d6</td><td>1–3 d3 rations · 4 oil flask · 5 d3 torches · 6 lantern</td></tr><tr><td>Armory</td><td>d6</td><td>1–3 weapon · 4–5 armor · 6 shield</td></tr><tr><td>Storage</td><td>d10</td><td>1 crowbar · 2 flask or bottle · 3 flint and steel · 4 rope · 5 20 ammunition · 6 d4 bandages · 7 d3 rations · 8 d3 torches · 9 oil flask · 10 lantern</td></tr><tr><td>Campsite</td><td>d4</td><td>1 kitchen · 2 armory · 3–4 storage table</td></tr><tr><td>Weapon</td><td>d12</td><td>1 spear · 2 polearm · 3 staff · 4 javelin · 5 club, hammer or axe · 6 short sword · 7 long sword · 8 shortbow · 9 heavy crossbow · 10 hand crossbow · 11 sling · 12 20 ammunition</td></tr><tr><td>Armor</td><td>d6</td><td>1–2 light · 3–4 medium · 5 heavy · 6 superheavy</td></tr><tr><td>Shield</td><td>d6</td><td>1–2 buckler · 3–5 shield · 6 tower shield</td></tr></tbody></table>
+    </div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":794,"height":1123}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

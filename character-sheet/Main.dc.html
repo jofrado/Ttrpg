@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Character sheet</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#ffffff}
+
+.sec{font-family:Cinzel,serif;font-weight:700;font-size:14px;letter-spacing:0.06em;color:#2b2620;margin:0;border-bottom:2px solid #2b2620;padding-bottom:2px;display:flex;justify-content:space-between;align-items:baseline}
+.sec small{font-family:Inter,sans-serif;font-size:9.5px;font-weight:600;letter-spacing:0.02em;color:#6b6357;text-transform:none}
+.lbl{font-size:9px;letter-spacing:0.08em;text-transform:uppercase;color:#6b6357;font-weight:600}
+.line{border-bottom:1.3px solid #2b2620;height:22px}
+.die{display:inline-flex;align-items:center;justify-content:center;width:27px;height:19px;border:1.2px solid #8a8174;border-radius:10px;font-size:10px;color:#3b352d;box-sizing:border-box}
+.bx{width:20px;height:20px;border:1.4px solid #2b2620;border-radius:3px;box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;font-size:8.5px;color:#6b6357}
+.cb{width:11px;height:11px;border:1.2px solid #2b2620;border-radius:2px;box-sizing:border-box;display:inline-block;flex-shrink:0}
+.row{display:flex;align-items:center;justify-content:space-between;height:25px;border-bottom:1px solid #d8d1c4}
+.nm{font-weight:600;font-size:12px}
+.hint{font-size:9px;color:#6b6357}
+.slot{width:84px;height:84px;box-sizing:border-box;border:1.2px solid #8a8174;display:flex;align-items:flex-start;justify-content:flex-start;padding:3px 4px;font-size:9px;color:#b3aa9c}
+
+</style>
+</helmet>
+<div style="width: 794px; height: 1123px; box-sizing: border-box; padding: 30px 34px; display: flex; flex-direction: column; gap: 11px; font-family: Inter, sans-serif; color: #2b2620; background: #ffffff;">
+<div style="display: flex; justify-content: space-between; align-items: baseline; border-bottom: 3px double #2b2620; padding-bottom: 5px;">
+  <h1 style="margin: 0; font-family: Cinzel, serif; font-size: 24px; letter-spacing: 0.08em;">Character Sheet</h1>
+  <span class="lbl">Class abilities: see your class reference sheet</span>
+</div>
+<div style="display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 12px; row-gap: 6px;">
+  <div style="grid-column: span 4;"><div class="line" style="height: 22px;"></div><div class="lbl">Name</div></div><div style="grid-column: span 2;"><div class="line" style="height: 22px;"></div><div class="lbl">Player</div></div><div style="grid-column: span 2;"><div class="line" style="height: 22px;"></div><div class="lbl">Ancestry</div></div><div style="grid-column: span 2;"><div class="line" style="height: 22px;"></div><div class="lbl">Class</div></div><div style="grid-column: span 2;"><div class="line" style="height: 22px;"></div><div class="lbl">Aspect</div></div>
+  <div style="grid-column: span 4; display: flex; flex-direction: column; justify-content: flex-end;"><div style="display: flex; gap: 10px; font-size: 11px; height: 22px; align-items: flex-end; border-bottom: 1.3px solid #2b2620;">
+    <span style="display: flex; align-items: center; gap: 4px;"><span class="cb"></span>Tank</span><span style="display: flex; align-items: center; gap: 4px;"><span class="cb"></span>DPS</span><span style="display: flex; align-items: center; gap: 4px;"><span class="cb"></span>Support</span></div><div class="lbl">Role</div></div>
+  <div style="grid-column: span 8;"><div class="line" style="height: 22px;"></div><div class="lbl">Getting out alive for</div></div>
+</div>
+
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 22px;">
+  <div style="display: flex; flex-direction: column;">
+    <h2 class="sec">Attributes <small>circle the die · +1 step per stage</small></h2>
+    <div class="row"><div style="display: flex; flex-direction: column; line-height: 1.1;"><span class="nm">Strength</span><span class="hint">Melee hit</span></div><div style="display: flex; gap: 3px;"><span class="die">d4</span><span class="die">d6</span><span class="die">d8</span><span class="die">d10</span><span class="die">d12</span></div></div>
+    <div class="row"><div style="display: flex; flex-direction: column; line-height: 1.1;"><span class="nm">Agility</span><span class="hint">Ranged hit</span></div><div style="display: flex; gap: 3px;"><span class="die">d4</span><span class="die">d6</span><span class="die">d8</span><span class="die">d10</span><span class="die">d12</span></div></div>
+    <div class="row"><div style="display: flex; flex-direction: column; line-height: 1.1;"><span class="nm">Swiftness</span><span class="hint">Dodge · stamina pool</span></div><div style="display: flex; gap: 3px;"><span class="die">d4</span><span class="die">d6</span><span class="die">d8</span><span class="die">d10</span><span class="die">d12</span></div></div>
+    <div class="row"><div style="display: flex; flex-direction: column; line-height: 1.1;"><span class="nm">Toughness</span><span class="hint">Defense · strain pool</span></div><div style="display: flex; gap: 3px;"><span class="die">d4</span><span class="die">d6</span><span class="die">d8</span><span class="die">d10</span><span class="die">d12</span></div></div>
+    <div class="row"><div style="display: flex; flex-direction: column; line-height: 1.1;"><span class="nm">Charisma</span><span class="hint">Counterspell · strangers</span></div><div style="display: flex; gap: 3px;"><span class="die">d4</span><span class="die">d6</span><span class="die">d8</span><span class="die">d10</span><span class="die">d12</span></div></div>
+    <div class="row"><div style="display: flex; flex-direction: column; line-height: 1.1;"><span class="nm">Perception</span><span class="hint">Spot, search, stealth</span></div><div style="display: flex; gap: 3px;"><span class="die">d4</span><span class="die">d6</span><span class="die">d8</span><span class="die">d10</span><span class="die">d12</span></div></div>
+  </div>
+  <div style="display: flex; flex-direction: column;">
+    <h2 class="sec">Skills <small>circle the die · Train: +1 step</small></h2>
+    <div class="row"><div style="display: flex; flex-direction: column; line-height: 1.1;"><span class="nm">Melee Weapons</span><span class="hint">With Strength</span></div><div style="display: flex; gap: 3px;"><span class="die">d4</span><span class="die">d6</span><span class="die">d8</span><span class="die">d10</span><span class="die">d12</span></div></div>
+    <div class="row"><div style="display: flex; flex-direction: column; line-height: 1.1;"><span class="nm">Ranged Weapons</span><span class="hint">With Agility</span></div><div style="display: flex; gap: 3px;"><span class="die">d4</span><span class="die">d6</span><span class="die">d8</span><span class="die">d10</span><span class="die">d12</span></div></div>
+    <div class="row"><div style="display: flex; flex-direction: column; line-height: 1.1;"><span class="nm">Reaction</span><span class="hint">Block, parry, dodge</span></div><div style="display: flex; gap: 3px;"><span class="die">d4</span><span class="die">d6</span><span class="die">d8</span><span class="die">d10</span><span class="die">d12</span></div></div>
+    <div class="row"><div style="display: flex; flex-direction: column; line-height: 1.1;"><span class="nm">Counterspell</span><span class="hint">With Charisma; casters only</span></div><div style="display: flex; gap: 3px;"><span class="die">d4</span><span class="die">d6</span><span class="die">d8</span><span class="die">d10</span><span class="die">d12</span></div></div>
+    <div class="row"><div style="display: flex; flex-direction: column; line-height: 1.1;"><span class="nm">Awareness</span><span class="hint">Spot traps, search rooms</span></div><div style="display: flex; gap: 3px;"><span class="die">d4</span><span class="die">d6</span><span class="die">d8</span><span class="die">d10</span><span class="die">d12</span></div></div>
+    <div class="row"><div style="display: flex; flex-direction: column; line-height: 1.1;"><span class="nm">Stealth</span><span class="hint">With Perception</span></div><div style="display: flex; gap: 3px;"><span class="die">d4</span><span class="die">d6</span><span class="die">d8</span><span class="die">d10</span><span class="die">d12</span></div></div>
+  </div>
+</div>
+
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 22px; row-gap: 9px;">
+  <div style="display: flex; flex-direction: column; gap: 4px;">
+    <h2 class="sec">Strain <small>2 + Toughness tier · +1 Dwarf · +1 light armor</small></h2>
+    <div style="display: flex; gap: 4px; flex-wrap: wrap;"><span class="bx" style="width: 20px; height: 20px;"></span><span class="bx" style="width: 20px; height: 20px;"></span><span class="bx" style="width: 20px; height: 20px;"></span><span class="bx" style="width: 20px; height: 20px;"></span><span class="bx" style="width: 20px; height: 20px;"></span><span class="bx" style="width: 20px; height: 20px;"></span><span class="bx" style="width: 20px; height: 20px;"></span><span class="bx" style="width: 20px; height: 20px;"></span><span class="bx" style="width: 20px; height: 20px;"></span><span class="bx" style="width: 20px; height: 20px;"></span><span class="bx" style="width: 20px; height: 20px;"></span><span class="bx" style="width: 20px; height: 20px;"></span></div>
+  </div>
+  <div style="display: flex; flex-direction: column; gap: 4px;">
+    <h2 class="sec">Stamina <small>4 + Swiftness tier · +2 Orc, Water · regain 1/turn (Body 2)</small></h2>
+    <div style="display: flex; gap: 4px; flex-wrap: wrap;"><span class="bx" style="width: 20px; height: 20px;"></span><span class="bx" style="width: 20px; height: 20px;"></span><span class="bx" style="width: 20px; height: 20px;"></span><span class="bx" style="width: 20px; height: 20px;"></span><span class="bx" style="width: 20px; height: 20px;"></span><span class="bx" style="width: 20px; height: 20px;"></span><span class="bx" style="width: 20px; height: 20px;"></span><span class="bx" style="width: 20px; height: 20px;"></span><span class="bx" style="width: 20px; height: 20px;"></span><span class="bx" style="width: 20px; height: 20px;"></span><span class="bx" style="width: 20px; height: 20px;"></span><span class="bx" style="width: 20px; height: 20px;"></span><span class="bx" style="width: 20px; height: 20px;"></span></div>
+  </div>
+  <div style="display: flex; flex-direction: column; gap: 4px;">
+    <h2 class="sec">Morale <small>mark it · start +2 · below −2: lost</small></h2>
+    <div style="display: flex; gap: 5px; align-items: flex-end;"><div style="display: flex; flex-direction: column; align-items: center; gap: 2px;"><span class="bx" style="width: 40px; height: 22px; font-size: 12px; font-weight: 700; color: #2b2620;">+2</span><span class="hint">d12</span></div><div style="display: flex; flex-direction: column; align-items: center; gap: 2px;"><span class="bx" style="width: 40px; height: 22px; font-size: 12px; font-weight: 700; color: #2b2620;">+1</span><span class="hint">d10</span></div><div style="display: flex; flex-direction: column; align-items: center; gap: 2px;"><span class="bx" style="width: 40px; height: 22px; font-size: 12px; font-weight: 700; color: #2b2620;">0</span><span class="hint">d8</span></div><div style="display: flex; flex-direction: column; align-items: center; gap: 2px;"><span class="bx" style="width: 40px; height: 22px; font-size: 12px; font-weight: 700; color: #2b2620;">−1</span><span class="hint">d6</span></div><div style="display: flex; flex-direction: column; align-items: center; gap: 2px;"><span class="bx" style="width: 40px; height: 22px; font-size: 12px; font-weight: 700; color: #2b2620;">−2</span><span class="hint">d4</span></div>
+      <div style="display: flex; flex-direction: column; gap: 3px; margin-left: 8px; font-size: 9.5px;"><span style="display: flex; align-items: center; gap: 4px;"><span class="cb"></span>Max +1 (luck gone)</span><span style="display: flex; align-items: center; gap: 4px;"><span class="cb"></span>Nature: never below 0</span></div>
+    </div>
+  </div>
+  <div style="display: flex; flex-direction: column; gap: 4px;">
+    <h2 class="sec">Luck <small>cross off each use · Nature: none</small></h2>
+    <div style="display: flex; gap: 5px; align-items: center;"><span class="bx" style="width: 40px; height: 22px; font-size: 11px; font-weight: 600; color: #2b2620;">d12</span><span class="bx" style="width: 40px; height: 22px; font-size: 11px; font-weight: 600; color: #2b2620;">d10</span><span class="bx" style="width: 40px; height: 22px; font-size: 11px; font-weight: 600; color: #2b2620;">d8</span><span class="bx" style="width: 40px; height: 22px; font-size: 11px; font-weight: 600; color: #2b2620;">d6</span><span class="bx" style="width: 40px; height: 22px; font-size: 11px; font-weight: 600; color: #2b2620;">d4</span>
+      <span class="hint" style="margin-left: 6px;">Last use: −1 morale, max +1</span>
+    </div>
+  </div>
+  <div style="display: flex; flex-direction: column; gap: 4px;">
+    <h2 class="sec">Resource <small>faith · balance · mana · corpses (Body: stamina)</small></h2>
+    <div style="display: flex; gap: 5px; align-items: flex-end;"><div style="display: flex; flex-direction: column; align-items: center; gap: 2px;"><span class="bx" style="width: 26px; height: 22px; font-size: 11px; font-weight: 600; color: #2b2620;">0</span><span class="hint">—</span></div><div style="display: flex; flex-direction: column; align-items: center; gap: 2px;"><span class="bx" style="width: 26px; height: 22px; font-size: 11px; font-weight: 600; color: #2b2620;">1</span><span class="hint">d4</span></div><div style="display: flex; flex-direction: column; align-items: center; gap: 2px;"><span class="bx" style="width: 26px; height: 22px; font-size: 11px; font-weight: 600; color: #2b2620;">2</span><span class="hint">d6</span></div><div style="display: flex; flex-direction: column; align-items: center; gap: 2px;"><span class="bx" style="width: 26px; height: 22px; font-size: 11px; font-weight: 600; color: #2b2620;">3</span><span class="hint">d8</span></div><div style="display: flex; flex-direction: column; align-items: center; gap: 2px;"><span class="bx" style="width: 26px; height: 22px; font-size: 11px; font-weight: 600; color: #2b2620;">4</span><span class="hint">d10</span></div><div style="display: flex; flex-direction: column; align-items: center; gap: 2px;"><span class="bx" style="width: 26px; height: 22px; font-size: 11px; font-weight: 600; color: #2b2620;">5</span><span class="hint">d12</span></div>
+    </div>
+  </div>
+  <div style="display: flex; flex-direction: column; gap: 6px; justify-content: flex-end;">
+    <div style="display: flex; gap: 16px; font-size: 10.5px; align-items: center;"><span style="display: flex; align-items: center; gap: 4px;"><b>Missed meals</b> in a row <span class="cb"></span><span class="cb"></span><span class="cb"></span><span class="cb"></span></span><span style="display: flex; align-items: center; gap: 4px;"><b>Missed rests</b> <span class="cb"></span><span class="cb"></span><span class="cb"></span><span class="cb"></span></span></div>
+    <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 10px;">
+    <div style="display: flex; flex-direction: column; gap: 1px;"><div class="line" style="height: 22px;"></div><span class="lbl">Movement</span></div>
+    <div style="display: flex; flex-direction: column; gap: 1px;"><div class="line" style="height: 22px;"></div><span class="lbl">Wound penalty</span></div>
+    <div style="display: flex; flex-direction: column; gap: 1px;"><div class="line" style="height: 22px;"></div><span class="lbl">Spotting (GM)</span></div>
+    </div>
+  </div>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 5px;">
+  <h2 class="sec">Wound slots <small>tick “Have” for each slot you own (Tank 3/2/1 · DPS 1/1/1 · Support 2/1/1) · cross out sold soul shards</small></h2>
+  <div style="display: flex; align-items: center; gap: 8px;">
+<div style="width: 92px; display: flex; flex-direction: column; line-height: 1.15;"><span class="nm">Serious</span><span class="hint">−1 each</span></div>
+<div style="display: flex; gap: 6px;"><div style="width: 108px; border: 1.5px solid #2b2620; border-radius: 6px; padding: 4px 6px; display: flex; flex-direction: column; gap: 3px; box-sizing: border-box;">
+<div style="display: flex; align-items: center; gap: 5px; font-size: 9.5px; font-weight: 600;"><span class="cb"></span>Have</div>
+<div style="display: flex; justify-content: space-between; font-size: 9.5px;"><span style="display: flex; align-items: center; gap: 3px;"><span class="cb"></span>Wounded</span><span style="display: flex; align-items: center; gap: 3px;"><span class="cb"></span>Scar</span></div>
+</div><div style="width: 108px; border: 1.5px solid #2b2620; border-radius: 6px; padding: 4px 6px; display: flex; flex-direction: column; gap: 3px; box-sizing: border-box;">
+<div style="display: flex; align-items: center; gap: 5px; font-size: 9.5px; font-weight: 600;"><span class="cb"></span>Have</div>
+<div style="display: flex; justify-content: space-between; font-size: 9.5px;"><span style="display: flex; align-items: center; gap: 3px;"><span class="cb"></span>Wounded</span><span style="display: flex; align-items: center; gap: 3px;"><span class="cb"></span>Scar</span></div>
+</div><div style="width: 108px; border: 1.5px solid #2b2620; border-radius: 6px; padding: 4px 6px; display: flex; flex-direction: column; gap: 3px; box-sizing: border-box;">
+<div style="display: flex; align-items: center; gap: 5px; font-size: 9.5px; font-weight: 600;"><span class="cb"></span>Have</div>
+<div style="display: flex; justify-content: space-between; font-size: 9.5px;"><span style="display: flex; align-items: center; gap: 3px;"><span class="cb"></span>Wounded</span><span style="display: flex; align-items: center; gap: 3px;"><span class="cb"></span>Scar</span></div>
+</div><div style="width: 108px; border: 1.5px dashed #2b2620; border-radius: 6px; padding: 4px 6px; display: flex; flex-direction: column; gap: 3px; box-sizing: border-box;">
+<div style="display: flex; align-items: center; gap: 5px; font-size: 9.5px; font-weight: 600;"><span class="cb"></span>Armor slot</div>
+<div style="display: flex; justify-content: space-between; font-size: 9.5px;"><span style="display: flex; align-items: center; gap: 3px;"><span class="cb"></span>Wounded</span><span style="display: flex; align-items: center; gap: 3px;"><span class="cb"></span>Scar</span></div>
+</div></div>
+<span class="hint" style="flex: 1; text-align: right;">Strain overflow lands here</span>
+</div>
+  <div style="display: flex; align-items: center; gap: 8px;">
+<div style="width: 92px; display: flex; flex-direction: column; line-height: 1.15;"><span class="nm">Critical</span><span class="hint">−2 each</span></div>
+<div style="display: flex; gap: 6px;"><div style="width: 108px; border: 1.5px solid #2b2620; border-radius: 6px; padding: 4px 6px; display: flex; flex-direction: column; gap: 3px; box-sizing: border-box;">
+<div style="display: flex; align-items: center; gap: 5px; font-size: 9.5px; font-weight: 600;"><span class="cb"></span>Have</div>
+<div style="display: flex; justify-content: space-between; font-size: 9.5px;"><span style="display: flex; align-items: center; gap: 3px;"><span class="cb"></span>Wounded</span><span style="display: flex; align-items: center; gap: 3px;"><span class="cb"></span>Scar</span></div>
+</div><div style="width: 108px; border: 1.5px solid #2b2620; border-radius: 6px; padding: 4px 6px; display: flex; flex-direction: column; gap: 3px; box-sizing: border-box;">
+<div style="display: flex; align-items: center; gap: 5px; font-size: 9.5px; font-weight: 600;"><span class="cb"></span>Have</div>
+<div style="display: flex; justify-content: space-between; font-size: 9.5px;"><span style="display: flex; align-items: center; gap: 3px;"><span class="cb"></span>Wounded</span><span style="display: flex; align-items: center; gap: 3px;"><span class="cb"></span>Scar</span></div>
+</div><div style="width: 108px; border: 1.5px dashed #2b2620; border-radius: 6px; padding: 4px 6px; display: flex; flex-direction: column; gap: 3px; box-sizing: border-box;">
+<div style="display: flex; align-items: center; gap: 5px; font-size: 9.5px; font-weight: 600;"><span class="cb"></span>Armor slot</div>
+<div style="display: flex; justify-content: space-between; font-size: 9.5px;"><span style="display: flex; align-items: center; gap: 3px;"><span class="cb"></span>Wounded</span><span style="display: flex; align-items: center; gap: 3px;"><span class="cb"></span>Scar</span></div>
+</div></div>
+<span class="hint" style="flex: 1; text-align: right;">Full row: wound goes up a level</span>
+</div>
+  <div style="display: flex; align-items: center; gap: 8px;">
+    <div style="width: 92px; display: flex; flex-direction: column; line-height: 1.15;"><span class="nm">Lethal</span><span class="hint">−3, dying</span></div>
+    <div style="display: flex; gap: 6px;"><div style="width: 108px; border: 1.5px solid #2b2620; border-radius: 6px; padding: 4px 6px; display: flex; flex-direction: column; gap: 3px; box-sizing: border-box;">
+<div style="display: flex; align-items: center; gap: 5px; font-size: 9.5px; font-weight: 600;"><span class="cb"></span>Have</div>
+<div style="display: flex; justify-content: space-between; font-size: 9.5px;"><span style="display: flex; align-items: center; gap: 3px;"><span class="cb"></span>Wounded</span><span style="display: flex; align-items: center; gap: 3px;"><span class="cb"></span>Scar</span></div>
+</div><div style="width: 108px; border: 1.5px dashed #2b2620; border-radius: 6px; padding: 4px 6px; display: flex; flex-direction: column; gap: 3px; box-sizing: border-box;">
+<div style="display: flex; align-items: center; gap: 5px; font-size: 9.5px; font-weight: 600;"><span class="cb"></span>Armor slot</div>
+<div style="display: flex; justify-content: space-between; font-size: 9.5px;"><span style="display: flex; align-items: center; gap: 3px;"><span class="cb"></span>Wounded</span><span style="display: flex; align-items: center; gap: 3px;"><span class="cb"></span>Scar</span></div>
+</div></div>
+    <div style="flex: 1; display: flex; align-items: flex-end; justify-content: flex-end; gap: 8px;"><div style="display: flex; flex-direction: column; align-items: flex-end;"><span class="nm" style="font-size: 11px;">Dying: rounds left</span><span class="hint">2d[Toughness] · reach a camp or the statue</span></div><div class="line" style="width: 70px; height: 30px;"></div></div>
+  </div>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 5px;">
+  <h2 class="sec">Worn and in hand <small>gear dice drop a step when they break (d20 roll of 1)</small></h2>
+  <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 16px;">
+    <div style="display: flex; flex-direction: column; gap: 2px;">
+<div style="display: flex; align-items: flex-end; gap: 6px;"><div class="line" style="flex: 1; height: 20px;"></div><span style="font-size: 10px; color: #6b6357;">now</span><div class="line" style="width: 30px; height: 20px;"></div><span style="font-size: 10px; color: #6b6357;">orig.</span><div class="line" style="width: 30px; height: 20px;"></div></div>
+<span class="lbl">Armor</span></div><div style="display: flex; flex-direction: column; gap: 2px;">
+<div style="display: flex; align-items: flex-end; gap: 6px;"><div class="line" style="flex: 1; height: 20px;"></div><span style="font-size: 10px; color: #6b6357;">now</span><div class="line" style="width: 30px; height: 20px;"></div><span style="font-size: 10px; color: #6b6357;">orig.</span><div class="line" style="width: 30px; height: 20px;"></div></div>
+<span class="lbl">Main hand</span></div><div style="display: flex; flex-direction: column; gap: 2px;">
+<div style="display: flex; align-items: flex-end; gap: 6px;"><div class="line" style="flex: 1; height: 20px;"></div><span style="font-size: 10px; color: #6b6357;">now</span><div class="line" style="width: 30px; height: 20px;"></div><span style="font-size: 10px; color: #6b6357;">orig.</span><div class="line" style="width: 30px; height: 20px;"></div></div>
+<span class="lbl">Off hand / shield</span></div>
+  </div>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 4px;">
+  <h2 class="sec">Inventory <small>place item tokens in the slots · worn and held gear takes slots too</small></h2>
+  <div style="display: flex; gap: 18px; align-items: flex-start;">
+    <div style="display: flex; flex-direction: column; gap: 3px;">
+<div style="display: flex; justify-content: space-between; align-items: baseline;"><span class="lbl" style="color: #2b2620;">Pack · 8 slots</span><span class="hint">everyone</span></div>
+<div style="display: grid; grid-template-columns: repeat(4, 84px); grid-auto-rows: 84px; border: 2px solid #2b2620; width: max-content;"><div class="slot"></div><div class="slot"></div><div class="slot"></div><div class="slot"></div><div class="slot"></div><div class="slot"></div><div class="slot"></div><div class="slot"></div></div>
+</div>
+    <div style="display: flex; flex-direction: column; gap: 3px;">
+<div style="display: flex; justify-content: space-between; align-items: baseline;"><span class="lbl" style="color: #2b2620;">Bonus slots</span><span class="hint">Human +2 · Body +2 · Warrior +4</span></div>
+<div style="display: grid; grid-template-columns: repeat(4, 84px); grid-auto-rows: 84px; border: 2px solid #2b2620; width: max-content;"><div class="slot"></div><div class="slot"></div><div class="slot"></div><div class="slot"></div><div class="slot"></div><div class="slot"></div><div class="slot"></div><div class="slot"></div></div>
+</div>
+  </div>
+</div>
+
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 22px; flex-grow: 1;">
+  <div style="display: flex; flex-direction: column; gap: 2px;"><h2 class="sec">Class choices <small>tradition, attunement, rituals, links</small></h2><div class="line"></div><div class="line"></div><div class="line"></div></div>
+  <div style="display: flex; flex-direction: column; gap: 2px;"><h2 class="sec">Scars and story</h2><div class="line"></div><div class="line"></div><div class="line"></div></div>
+</div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":794,"height":1123}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

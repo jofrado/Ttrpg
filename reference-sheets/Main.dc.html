@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Reference: domains</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>body{margin:0;background:#ffffff}</style>
+</helmet>
+<div style="width: 794px; height: 1123px; box-sizing: border-box; padding: 40px 44px; display: flex; flex-direction: column; gap: 12px; font-family: Inter, sans-serif; color: #231f1a; background: #ffffff;">
+  <div style="display: flex; justify-content: space-between; align-items: baseline; border-bottom: 3px double #231f1a; padding-bottom: 6px;">
+    <h1 style="margin: 0; font-family: Cinzel, serif; font-size: 26px; letter-spacing: 0.08em;">Domains</h1>
+    <span style="font-size: 11px; color: #5c554b; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase;">Player reference 2</span>
+  </div>
+  <sc-for list="{{domains}}" as="d" hint-placeholder-count="5">
+    <div style="border: 2px solid {{d.color}}; border-radius: 8px; overflow: hidden; display: flex; flex-direction: column;">
+      <div style="background: {{d.color}}; color: #ffffff; display: flex; justify-content: space-between; align-items: center; padding: 5px 12px;">
+        <span style="font-family: Cinzel, serif; font-size: 17px; font-weight: 700; letter-spacing: 0.06em;">{{d.name}}</span>
+        <span style="font-size: 11px; font-weight: 600;">{{d.classes}}</span>
+      </div>
+      <div style="padding: 7px 12px 9px; display: flex; flex-direction: column; gap: 4px;">
+        <span style="font-size: 13px; font-style: italic; color: #4f4940;">{{d.flavor}}</span>
+        <sc-for list="{{d.rules}}" as="r" hint-placeholder-count="3">
+          <div style="display: flex; gap: 6px; font-size: 13.5px; line-height: 1.38;"><span style="color: {{d.color}}; font-weight: 700;">•</span><span>{{r}}</span></div>
+        </sc-for>
+        <div style="margin-top: 3px; background: {{d.tint}}; border-radius: 5px; padding: 5px 9px; font-size: 13.5px; line-height: 1.38;"><span style="font-weight: 700; color: {{d.color}};">Domain ability: </span><span>{{d.ability}}</span></div>
+      </div>
+    </div>
+  </sc-for>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":794,"height":1123}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return { domains: [
+      { name: 'Holy · Faith', classes: 'Paladin · Crusader · Priest', color: '#8A5E0E', tint: '#F6EEDB',
+        flavor: 'Your devotion is your weapon. Every blow struck and every attack held back is an act of faith.',
+        rules: ['Faith is a level from 0 to 5, rolled as your faith die: 5 = d12, 4 = d10, 3 = d8, 2 = d6, 1 = d4, 0 = no die. Start each run at 5.',
+                'Abilities cost faith, which lowers your die.',
+                'Acts of faith: +1 for each successful shield block, +1 each time you deal 1 or more strain, +5 for the downtime action Pray.'],
+        ability: 'You may always roll your faith die instead of your mental die.' },
+      { name: 'Nature · Balance', classes: 'Monk · Shaman · Druid', color: '#2E6339', tint: '#E3EFE4',
+        flavor: 'You draw on the balance of the world, and when you must, you take more than it gives and pay with your body.',
+        rules: ['Balance is a pool of 5. You may spend below 0: each point overspent costs 1 strain.',
+                'Give up your action to regain 2 balance (you can still react). The downtime action Meditate restores all of it.'],
+        ability: 'You have no luck die, but your morale can never drop below 0.' },
+      { name: 'Arcane · Mana', classes: 'Abjurer · Wizard · Bard', color: '#2E4A86', tint: '#E3E9F5',
+        flavor: 'Magic is a science, and you have studied it all your life.',
+        rules: ['Mana is a pool of 5. You can never spend more than you have.',
+                'Regain 1 mana at the start of each round. The downtime action Study refills it.'],
+        ability: 'Reroll a failed counterspell for free.' },
+      { name: 'Corruption · Corpses and soul shards', classes: 'Death Knight · Warlock · Plague Doctor', color: '#5B2B6E', tint: '#EFE5F3',
+        flavor: 'Sell parts of your soul to fuel your dark spells using the corpses of your enemies.',
+        rules: ['Every enemy that dies leaves one corpse for the whole party. At any time, destroy one to store it (up to 5). Stored corpses count as corpses on the battlefield and carry over between stages.',
+                'Soul shards are your wound slots.'],
+        ability: 'Soul rituals: in downtime, sell wound slots for the powers on your class sheet. Sold slots are gone for good; armor slots can’t be sold.' },
+      { name: 'Body · Stamina', classes: 'Warrior · Hunter · Alchemist', color: '#8E2F22', tint: '#F5E4E0',
+        flavor: 'No gods and no magic: only steel, training and the strength of your own body.',
+        rules: ['You regain 2 stamina per turn instead of 1, and spend it on your abilities as well as reactions and heavy attacks.'],
+        ability: '+1 to crafting and repairing rolls, and +2 carrying capacity.' }
+    ] };
+  }
+}
+</script>
+</body>
+</html>

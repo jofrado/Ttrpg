@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Reference: Resting and Downtime</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#ffffff}
+.h{font-family:Cinzel,serif;font-size:16.5px;font-weight:700;letter-spacing:0.06em;margin:0;border-bottom:2px solid #231f1a;padding-bottom:2px;color:#231f1a}
+.t{width:100%;border-collapse:collapse;font-size:14.2px;line-height:1.3}
+.t th{text-align:left;font-size:12.7px;text-transform:uppercase;letter-spacing:0.05em;color:#4f4940;border-bottom:1px solid #8f8679;padding:2px 4px;font-weight:600}
+.t td{border-bottom:1px solid #ddd6ca;padding:2px 4px;vertical-align:top}
+.t td:first-child{font-weight:600}
+.p{font-size:14.2px;line-height:1.38;margin:0}
+.ul{margin:0;padding-left:16px;font-size:14.2px;line-height:1.38;display:flex;flex-direction:column;gap:2px}
+.ol{margin:0;padding-left:18px;font-size:14.2px;line-height:1.38;display:flex;flex-direction:column;gap:2px}
+.note{font-size:14.2px;line-height:1.38;margin:0;background:#F1ECE3;border-radius:5px;padding:5px 8px}
+</style>
+</helmet>
+<div style="width: 794px; height: 1123px; box-sizing: border-box; padding: 38px 42px; display: flex; flex-direction: column; gap: 10px; font-family: Inter, sans-serif; color: #231f1a; background: #ffffff;">
+  <div style="display: flex; justify-content: space-between; align-items: baseline; border-bottom: 3px double #231f1a; padding-bottom: 6px;">
+    <h1 style="margin: 0; font-family: Cinzel, serif; font-size: 26px; letter-spacing: 0.08em; color: #231f1a;">Resting and Downtime</h1>
+    <span style="font-size: 11px; color: #5c554b; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase;">Player reference 8</span>
+  </div>
+  <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 22px; flex-grow: 1;">
+    <div style="display: flex; flex-direction: column; gap: 11px; min-width: 0;">
+      <h2 class="h">When you rest</h2>
+      <ul class="ul"><li>Between every two stages, including before the final boss. These rests always count as a campsite.</li><li>At an abandoned campsite.</li><li>Anywhere else, with <b>one action fewer</b>.</li><li>Every rest costs food and light.</li></ul>
+      <h2 class="h">1 · Upkeep</h2>
+      <ul class="ul"><li>Each character eats a <b>ration</b>. Skipping it is a missed meal: −1 morale, then −2, −3… (Undead: one extra rest first).</li><li>The party needs a <b>campfire</b> for light: 3 torches or 3 lanterns, or 2 with flint and steel. Without one, you rest in darkness (−2 morale while it lasts).</li></ul>
+      <h2 class="h">2 · Downtime actions</h2>
+      <p class="p">Your morale when the rest starts sets your number of actions. Actions can be repeated.</p>
+      <table class="t"><thead><tr><th>Morale</th><th>−2 or −1</th><th>0</th><th>+1 or +2</th></tr></thead><tbody><tr><td>Actions</td><td>1</td><td>2</td><td>3</td></tr></tbody></table>
+      <table class="t"><colgroup><col style="width: 30%;"><col style="width: 70%;"></colgroup><thead><tr><th>Action</th><th>Effect</th></tr></thead><tbody><tr><td>Heal a wound</td><td>Heal one wound if you have the means: 3 bandages for a serious wound, or a healer</td></tr><tr><td>Heal a scar</td><td>Remove one scar</td></tr><tr><td>Tell a story</td><td>+1 morale</td></tr><tr><td>Train</td><td>Raise one skill by one step</td></tr><tr><td>Repair</td><td>Roll the item’s original die; beat its current die and it gains one step back</td></tr><tr><td>Upgrade</td><td>Roll the die it would become; beat its current die and it improves one step (up to d12; unbroken items only)</td></tr><tr><td>Pray (Holy)</td><td>Gain 5 faith</td></tr><tr><td>Study (Arcane)</td><td>Refill mana</td></tr><tr><td>Meditate (Nature)</td><td>Refill balance</td></tr></tbody></table>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 11px; min-width: 0;">
+      <h2 class="h">Free in downtime</h2>
+      <ul class="ul"><li><b>Healing spells and abilities</b> cost no action; you only pay their cost.</li><li><b>Soul rituals</b> (Corruption): sell wound slots for the powers on your class sheet. Sold slots are gone for good; armor slots can’t be sold.</li></ul>
+      <h2 class="h">Better odds</h2>
+      <ul class="ul"><li>At a <b>forge</b>, repair and upgrade rolls are made twice, keeping the higher.</li><li><b>Body classes</b> get +1 to crafting and repairing rolls.</li></ul>
+      <h2 class="h">Class notes</h2>
+      <table class="t"><colgroup><col style="width: 36%;"><col style="width: 64%;"></colgroup><tbody><tr><td>Shaman (Earth)</td><td>+1 downtime action every time you rest</td></tr><tr><td>Priest (Replenishment)</td><td>Healing costs 1 less again in downtime</td></tr><tr><td>Monk, Druid</td><td>Cure Wounds works in downtime</td></tr><tr><td>Alchemist</td><td>Brewing pauses during downtime. Protecting charm and Poison are made here, 1 per stage. Your pouch empties at the start of every stage</td></tr></tbody></table>
+      <h2 class="h">3 · Recovery</h2>
+      <ul class="ul"><li>Everyone regains <b>all stamina</b>.</li><li>Roll your Toughness die and regain <b>half the result</b> (rounded up) in strain.</li><li><b>+1 morale</b> if the party had light and food.</li></ul>
+      <h2 class="h">End of a stage</h2>
+      <ul class="ul"><li>When you take the way down, every character raises <b>one attribute by one step</b>.</li><li>Stage cleared: <b>+1 morale</b>.</li><li>Stored corpses carry over to the next stage.</li></ul>
+      <p class="note"><b>A rest, step by step:</b> eat → light the fire → spend actions → recover stamina and strain → +1 morale.</p>
+    </div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":794,"height":1123}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

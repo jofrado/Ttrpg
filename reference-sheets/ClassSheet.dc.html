@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Reference: class sheet</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>body{margin:0;background:#ffffff}</style>
+</helmet>
+<div style="width: 794px; height: 1123px; box-sizing: border-box; padding: 40px 44px; display: flex; flex-direction: column; gap: 14px; font-family: Inter, sans-serif; color: #231f1a; background: #ffffff;">
+  <div style="background: {{c.color}}; color: #ffffff; border-radius: 8px; padding: 14px 18px; display: flex; justify-content: space-between; align-items: flex-end;">
+    <div style="display: flex; flex-direction: column; gap: 2px;">
+      <span style="font-size: 11px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase;">{{c.domain}} · {{c.role}}</span>
+      <h1 style="margin: 0; font-family: Cinzel, serif; font-size: 36px; letter-spacing: 0.06em;">{{c.name}}</h1>
+    </div>
+    <span style="font-size: 12.5px; font-style: italic; max-width: 330px; text-align: right; line-height: 1.35;">{{c.quote}}</span>
+  </div>
+  <span style="font-size: 15px; line-height: 1.4;">{{c.line}}</span>
+
+  <div style="display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px;">
+    <sc-for list="{{c.facts}}" as="f" hint-placeholder-count="5">
+      <div style="border: 1.5px solid {{c.color}}; border-radius: 6px; padding: 6px 8px; display: flex; flex-direction: column; gap: 2px;">
+        <span style="font-size: 10px; font-weight: 600; letter-spacing: 0.07em; text-transform: uppercase; color: {{c.color}};">{{f.k}}</span>
+        <span style="font-size: 12.5px; line-height: 1.3;">{{f.v}}</span>
+      </div>
+    </sc-for>
+  </div>
+
+  <div style="background: {{c.tint}}; border-radius: 8px; padding: 10px 14px; display: flex; flex-direction: column; gap: 5px;">
+    <span style="font-size: 10px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: {{c.color}};">Class ability</span>
+    <span style="font-family: Cinzel, serif; font-size: 21px; font-weight: 700;">{{c.ability.name}}</span>
+    <sc-for list="{{c.ability.items}}" as="i" hint-placeholder-count="3">
+      <div style="display: flex; gap: 7px; font-size: {{c.fs}}px; line-height: 1.42;"><span style="color: {{c.color}}; font-weight: 700;">•</span><span><b>{{i.b}}</b>{{i.t}}</span></div>
+    </sc-for>
+  </div>
+
+  <sc-for list="{{c.aspects}}" as="a" hint-placeholder-count="2">
+    <div style="border: 2px solid {{c.color}}; border-radius: 8px; padding: 10px 14px; display: flex; flex-direction: column; gap: 5px;">
+      <span style="font-size: 10px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: {{c.color}};">Aspect</span>
+      <span style="font-family: Cinzel, serif; font-size: 21px; font-weight: 700;">{{a.name}}</span>
+      <span style="font-size: 13px; font-style: italic; color: #4f4940;">{{a.flavor}}</span>
+      <sc-for list="{{a.items}}" as="i" hint-placeholder-count="3">
+        <div style="display: flex; gap: 7px; font-size: {{c.fs}}px; line-height: 1.42;"><span style="color: {{c.color}}; font-weight: 700;">•</span><span><b>{{i.b}}</b>{{i.t}}</span></div>
+      </sc-for>
+    </div>
+  </sc-for>
+
+  <sc-for list="{{c.shadow}}" as="sh" hint-placeholder-count="0">
+    <div style="background: #2B2430; color: #F2ECF6; border-radius: 8px; padding: 10px 14px; display: flex; flex-direction: column; gap: 5px;">
+      <span style="font-size: 10px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #C9B6E0;">If you go insane (see Morale)</span>
+      <span style="font-family: Cinzel, serif; font-size: 21px; font-weight: 700;">{{sh.name}}</span>
+      <sc-for list="{{sh.items}}" as="i" hint-placeholder-count="3">
+        <div style="display: flex; gap: 7px; font-size: 14.5px; line-height: 1.4;"><span style="color: #C9B6E0; font-weight: 700;">•</span><span><b>{{i.b}}</b>{{i.t}}</span></div>
+      </sc-for>
+    </div>
+  </sc-for>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"cls":{"editor":"enum","options":["Paladin","Crusader","Priest","Monk","Shaman","Druid","Abjurer","Wizard","Bard","Death Knight","Warlock","Plague Doctor","Warrior","Hunter","Alchemist"],"default":"Paladin"},"$preview":{"width":794,"height":1123}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const H = ["#8A5E0E", "#F6EEDB"], N = ["#2E6339", "#E3EFE4"], A = ["#2E4A86", "#E3E9F5"], C = ["#5B2B6E", "#EFE5F3"], B = ["#8E2F22", "#F5E4E0"];
+    const i = (b, t) => ({ b: b ? b : "", t: t });
+    const facts = (slots, res, caster, attrs, gear) => [
+      { k: "Wound slots", v: slots }, { k: "Resource", v: res }, { k: "Spellcaster", v: caster }, { k: "Key attributes", v: attrs }, { k: "Suggested gear", v: gear }];
+    const T = "3 serious · 2 critical · 1 lethal", D = "1 serious · 1 critical · 1 lethal", S = "2 serious · 1 critical · 1 lethal";
+    const classes = {
+      "Paladin": { dom: H, domain: "Holy", role: "Tank", quote: "“Stand behind me. Nothing gets past my oath.”",
+        line: "A sworn protector whose faith becomes armor for everyone near him.",
+        facts: facts(T, "Faith (starts at 5)", "No", "Toughness, Strength", "Heavy armor, shield, one-handed weapon"),
+        ability: { name: "Aura of the Oath", items: [i("", "Your aura reaches 2 squares around you."), i("", "Whenever an enemy rolls damage against anyone inside it, you included, the target rolls its defense (Toughness + armor) twice and keeps the higher.")] },
+        aspects: [
+          { name: "Aspect of the Aegis", flavor: "Wrap your allies in divine shields.", items: [i("Divine shield: ", "spend faith to give an ally a shield that blocks the next damage they would take: 2 faith for an ally inside your aura, 3 for one outside it.")] },
+          { name: "Aspect of Protection", flavor: "Throw yourself in front of the blow.", items: [i("Intercept: ", "when an enemy attacks an ally, you may intercept the attack and block it yourself, paying 1 faith plus the block's usual stamina.")] }],
+        shadow: [{ name: "Aura of Dread", items: [i("", "Enemies inside your aura roll their damage rolls twice and keep the lower (instead of their targets rolling defense twice)."), i("", "Divine shield and Intercept are paid with insanity.")] }] },
+      "Crusader": { dom: H, domain: "Holy", role: "DPS", quote: "“Judgment is not delayed. It is delivered.”",
+        line: "A holy zealot who brings righteous judgment with every blow.",
+        facts: facts(D, "Faith (starts at 5)", "No", "Strength, Toughness", "Medium armor, a long sword or a Power weapon"),
+        ability: { name: "Righteous Strike", items: [i("", "Add your faith die to your hit rolls. You can roll your faith die twice on one hit: once in place of your mental die and once added by this ability."), i("", "Whenever you deal damage, you may spend 1 faith to heal 1 strain on yourself.")] },
+        aspects: [
+          { name: "Aspect of Wrath", flavor: "Strike with the full weight of your faith.", items: [i("", "Whenever you damage an enemy, pay X faith to deal X + 1 additional strain.")] },
+          { name: "Aspect of Zeal", flavor: "Strike again, and again.", items: [i("", "Pay 2 faith to make one additional attack this turn.")] }],
+        shadow: [{ name: "Reckless", items: [i("", "Reroll your hit rolls and the d20 of your damage rolls, keeping the better. Enemies attacking you may reroll their attack rolls too."), i("", "Add your insanity die to hits instead of faith. No self-healing."), i("Wrath: ", "pay X insanity to deal X + 2 additional strain. Zeal: 2 insanity.")] }] },
+      "Priest": { dom: H, domain: "Holy", role: "Support", quote: "“The light does not ask what you did. Only whether you will rise.”",
+        line: "A channel of divine light who heals, blesses and smites.",
+        facts: facts(S, "Faith (starts at 5)", "Yes, needs a focus", "Charisma, Toughness", "Light armor, spellcasting focus"),
+        ability: { name: "Holy Spells", items: [i("", "You pay for spells with faith and know three:"), i("Divine Smite ", "(1 faith, an action): deal 1 strain to an enemy."), i("Counterspell: ", "stop an enemy spell (see Magic)."), i("Healing Word: ", "heal X strain for X faith, a serious wound for 3 or a critical wound for 5. Always costs at least 1.")] },
+        aspects: [
+          { name: "Aspect of Serenity", flavor: "Bless your allies' hands.", items: [i("Bless ", "(2 faith): give an ally a blessing die the size of your faith die before paying. They add it to one roll of their choice, then it's gone. A character holds one blessing at a time.")] },
+          { name: "Aspect of Replenishment", flavor: "The purest healer.", items: [i("", "Healing spells cost 1 less faith, and another 1 less during downtime, but always at least 1."), i("", "1 faith heals 2 strain in combat, 3 in downtime. A serious wound costs 2 (1 in downtime); a critical wound costs 4 (3 in downtime).")] }],
+        shadow: [{ name: "Shadow Spells", items: [i("", "Healing Word is gone."), i("Shadow Smite ", "(replaces Divine Smite; 1 insanity, an action): deal 2 strain. You can cast it even at 0 insanity."), i("Serenity: ", "Bless becomes Dark Gift: same rules, with your insanity die."), i("Replenishment becomes Ruin: ", "Shadow Smite deals 3 strain.")] }] },
+      "Monk": { dom: N, domain: "Nature", role: "Tank", quote: "“The river does not fight the stone. It simply outlasts it.”",
+        line: "An unarmed fighter who endures through focus and inner peace.",
+        facts: facts(T, "Balance (pool of 5)", "No", "Swiftness, Toughness, Strength", "No armor, weapons or shields"),
+        ability: { name: "Empty Hand", items: [i("", "You can't wear armor or use weapons or shields. Whenever you would roll an equipment die (weapon, armor or shield), roll your balance die instead: 5 = d12, 4 = d10, 3 = d8, 2 = d6, 1 = d4, 0 or less = no die."), i("", "Dodging costs you 1 less stamina."), i("Defensive stance: ", "at any time, even as a reaction and without an action, pay 1 balance. Until the start of your next turn your movement is halved, but you can block without a shield (usual stamina). Pay 1 balance at the start of your turn to stay in it.")] },
+        aspects: [
+          { name: "Aspect of Patience", flavor: "Turn every blocked blow back on the attacker.", items: [i("Counter: ", "when you successfully block an attack, spend 2 balance to attack the attacker immediately.")] },
+          { name: "Aspect of Endurance", flavor: "Heal with your hands.", items: [i("Cure Wounds ", "(an action): restore X strain to a target in melee range for X balance, or heal a serious wound for 3. Works in downtime too, at no action cost.")] }] },
+      "Shaman": { dom: N, domain: "Nature", role: "DPS", quote: "“The storm answers to no one. Today it answers to me.”",
+        line: "A warrior who calls on storms, spirits and the elements.",
+        facts: facts(D, "Balance (pool of 5)", "Elements aspect only, needs a focus", "Toughness; Strength or Agility (Fury), Charisma (Elements)", "Elements: light armor, focus. Fury: medium armor, two one-handed weapons"),
+        ability: { name: "Elemental Tradition", items: [i("", "Choose one tradition when you create your character. It never changes."), i("Fire: ", "deal 1 additional strain whenever you hit an enemy."), i("Metal: ", "reroll your equipment dice and keep the higher."), i("Water: ", "+2 maximum stamina, and you can counterspell."), i("Wood: ", "+2 strain and +1 serious wound slot."), i("Earth: ", "+1 downtime action every time you rest.")] },
+        aspects: [
+          { name: "Aspect of the Elements", flavor: "Storms, fire and ice from your hands.", items: [i("", "You are a spellcaster: cast the four elemental spells and their amplified versions (see Magic), paying with balance. No healing spells.")] },
+          { name: "Aspect of Fury", flavor: "Weapons wreathed in wind, fire, water and stone.", items: [i("", "Pay balance to enchant a weapon until the start of your next turn. Each weapon holds one enchantment; dual-wielders can enchant both."), i("Air (3): ", "Windfury, attack twice with this weapon this turn. One-handed melee or any ranged weapon (Reload weapons still reload between shots)."), i("Fire (2): ", "enemies you hit start burning."), i("Water (2): ", "reroll the hit roll, and you may move again after attacking."), i("Earth (3): ", "roll the d20 of your damage roll twice and keep the higher.")] }] },
+      "Druid": { dom: N, domain: "Nature", role: "Support", quote: "“Everything that falls feeds something that grows.”",
+        line: "A shapeshifter who nurtures, restores and becomes the wild.",
+        facts: facts(S, "Balance (pool of 5)", "Yes, needs no focus", "Toughness, Swiftness", "Light armor, one-handed weapon"),
+        ability: { name: "Shapeshift", items: [i("", "Entering a wild shape takes no action; leaving is free. While shapeshifted, roll your balance die instead of equipment dice. No spells as a bear, cat or treant."), i("Bear form (2 balance): ", "reroll your reactions and defense rolls, keeping the higher."), i("Cat form (2 balance): ", "reroll your hit rolls, keeping the higher; your movement is doubled."), i("Cure Wounds ", "(spell, an action; both aspects): restore X strain to a target in melee range for X balance, or heal a serious wound for 3. Works in downtime too.")] },
+        aspects: [
+          { name: "Aspect of the Wild", flavor: "Become a rooted treant and heal the deepest wounds.", items: [i("", "Cure Wounds can also heal a critical wound for 5 balance."), i("Treant form (3 balance): ", "you are rooted (movement 0), can block without a shield, and reroll every roll, keeping the higher. No spells. At the start of each turn pay 2 stamina to stay a treant.")] },
+          { name: "Aspect of the Moon", flavor: "Become a spirit of the stars.", items: [i("Moonkin form (3 balance): ", "a spirit of stars that can't attack but can cast."), i("Moonfire ", "(spell, 1 balance): deal 1 strain."), i("Blessing of the Moon ", "(spell, 5 balance, moonkin only): until the start of your next turn, you and every ally double the results of your dice rolls (not the d20 of a damage roll).")] }] },
+      "Abjurer": { dom: A, domain: "Arcane", role: "Tank", quote: "“You may strike. You will not land.”",
+        line: "A scholar of wards and denial who keeps the party untouched.",
+        facts: facts(T, "Mana (pool of 5)", "Yes, needs a focus", "Charisma, Toughness", "Medium armor, spellcasting focus"),
+        ability: { name: "Ward", items: [i("", "Place a ward on yourself or an ally for free. Wards last forever, and any number can be active."), i("", "Whenever a warded character reacts (block, parry or dodge), you may pay 2 mana to let them reroll and keep the higher.")] },
+        aspects: [
+          { name: "Aspect of Warding", flavor: "Block for anyone you have warded.", items: [i("", "Whenever a warded character is attacked, pay 1 mana to give them a free block, rolled with your Reaction + Charisma + mental die. Ward blocks can stop heavy attacks.")] },
+          { name: "Aspect of Disruption", flavor: "Hurl attackers away before they strike.", items: [i("", "When an enemy attacks a warded character, pay 1 mana to move that enemy up to 2 squares first. The attack happens after the move and fails if the enemy has lost range or line of sight."), i("", "Hard crowd control: bosses ignore it, and their next damage taken is one level worse instead.")] }] },
+      "Wizard": { dom: A, domain: "Arcane", role: "DPS", quote: "“I did not study for thirty years to miss.”",
+        line: "Raw arcane power, studied and unleashed.",
+        facts: facts(D, "Mana (pool of 5)", "Yes, needs a focus", "Charisma, Toughness", "Light armor, spellcasting focus"),
+        ability: { name: "Attunement", items: [i("", "Choose one element: fire, ice, lightning or acid. Spells of that element cost you 1 less mana, down to 0."), i("", "If you cast a spell last turn, you regain 2 mana instead of 1 at the start of your turn.")] },
+        aspects: [
+          { name: "Aspect of the Spellslinger", flavor: "Master every element.", items: [i("", "You cast all four elements and their amplified versions (see Magic).")] },
+          { name: "Aspect of Conjuration", flavor: "Summon elementals instead of casting.", items: [i("Summoning ", "takes your action. A level 1–5 elemental costs that much mana (1 less if it matches your attuned element: air = lightning, fire = fire, ice = ice, earth = acid). Its level is its die (d4–d12), its favours (1–5) and its strain (1–5). Any wound deals it just 1 strain."), i("Acting: ", "give up your action to let any number of your elementals act. Each action costs it 1 favour; with no favours left, it vanishes."), i("Attack: ", "a spell (no roll; only a counterspell stops it) dealing 1 strain plus its passive. Block: every elemental but air blocks each attack for free (no favour), rolling 2× its die + your mental die."), i("Passives: ", "fire deals +1 strain; ice stuns what it damages; earth forces enemies to attack it; air can't be harmed.")] }] },
+      "Bard": { dom: A, domain: "Arcane", role: "Support", quote: "“Every legend needs someone to sing it. Preferably someone alive.”",
+        line: "Weaves magic through music and words to lift allies and unmake foes.",
+        facts: facts(S, "Mana (pool of 5)", "Yes, needs a focus (an instrument works)", "Charisma, Toughness", "Light armor, spellcasting focus"),
+        ability: { name: "Inspire", items: [i("Inspire ", "(spell, 5 mana): raise the whole party's morale by 1.")] },
+        aspects: [
+          { name: "Aspect of Eloquence", flavor: "Words of power that wound, silence magic and command.", items: [i("Power Word Harm ", "(1 mana): deal 1 strain."), i("Power Word Cancel ", "(+1 mana): when you counterspell, add +1 to the roll. Once per counterspell."), i("Power Word Command ", "(4 mana): control an enemy on its next turn. Move it, attack with it (never itself) or cast its spells. Hard crowd control.")] },
+          { name: "Aspect of Harmony", flavor: "Power chords that stop foes, heal and quicken.", items: [i("Dissonance ", "(2 mana): cancel an enemy's action. Hard crowd control."), i("Harmony ", "(1 or 3 mana): an ally restores 1 strain, or a serious wound for 3."), i("Speed ", "(4 mana): all allies' reactions cost 1 less stamina until their next turn.")] }] },
+      "Death Knight": { dom: C, domain: "Corruption", role: "Tank", quote: "“I died once already. It didn't take.”",
+        line: "A knight who refuses to die, drawing strength from decay.",
+        facts: facts(T + " (some may be sold)", "Corpses (store up to 5), soul shards", "No", "Toughness, Strength", "Heavy armor, shield, one-handed weapon"),
+        ability: { name: "Ghoulish Rage", items: [i("", "Destroy a corpse to force an enemy to attack you on its next turn (a taunt; works on bosses). Each corpse ability, and each tier of one, can be used once per turn."), i("Sell a serious wound: ", "+1 free block per turn (no stamina, still needs a shield). Repeatable. Your blocks can also stop heavy attacks."), i("Sell a critical wound: ", "reroll your block rolls and defense rolls, keeping the higher."), i("Sell a lethal wound: ", "all damage you take is one tier lower (lethal → critical → serious → strain).")] },
+        aspects: [
+          { name: "Aspect of Blood", flavor: "Drain life from the dead.", items: [i("Siphon Life ", "(free): destroy a corpse in melee range to restore 2 strain."), i("Sell serious: ", "Siphon Life restores +1 strain (repeatable)."), i("Sell critical: ", "Siphon Life can heal a serious wound instead."), i("Sell lethal: ", "Siphon Life can heal a critical wound.")] },
+          { name: "Aspect of Frost", flavor: "Freeze your attackers in place.", items: [i("", "When an enemy attacks you, destroy a corpse within 2 squares of it to make it reroll the attack (the new roll stands). Frost can't touch spells."), i("Sell serious: ", "the reroll keeps the lower."), i("Sell critical: ", "destroy 2 corpses to cancel the attack."), i("Sell lethal: ", "destroy a corpse to freeze the attacker: the attack stops and it is stunned until the start of its next turn.")] }] },
+      "Warlock": { dom: C, domain: "Corruption", role: "DPS", quote: "“Everything has a price. I simply pay it first.”",
+        line: "Wields forbidden power bought with pieces of his own soul.",
+        facts: facts(D + " (some may be sold)", "Corpses (store up to 5), soul shards", "Yes, needs a focus; can't counterspell", "Toughness, Agility", "Light armor, spellcasting focus"),
+        ability: { name: "Unholy Rites", items: [i("Corpse Explosion ", "(spell): destroy a corpse to deal 1 strain to every enemy in the 8 squares around it."), i("Hex ", "(spell): destroy a corpse to hex an enemy. The next time it takes damage, it takes 1 extra strain, then the hex is gone. One hex at a time; nothing can increase the hex's strain.")] },
+        aspects: [
+          { name: "Aspect of Destruction", flavor: "Curses, hellfire and pacts that make every wound deadlier.", items: [i("Hellfire: ", "destroy X corpses to deal 1 strain to X enemies."), i("Sell serious: ", "cast Hex without a corpse (still an action)."), i("Sell critical: ", "all your damage is one level worse (strain → serious → critical → lethal)."), i("Sell lethal: ", "your damage doubles its tier (strain 1, serious 2, critical 3, lethal 4; anything above is lethal)."), i("", "With every slot sold, any strain beyond your pool or any wound kills you.")] },
+          { name: "Aspect of Corruption", flavor: "Summon demons from the pit.", items: [i("Summon ", "(an action): pay strain plus 1–5 corpses; the corpses set its demonic die (d4–d12) and favours (1–5). Give up your action to let any number act. Each action or reaction costs a favour; a demon that would be wounded loses a favour instead. Hit = 2× demonic die + your mental die; damage = demonic die + d20."), i("Infernal Imp ", "(1 strain): attacks. "), i("Voidwalker ", "(2 strain): taunts, 1 free block per turn, attacks; when destroyed it becomes an Imp with the same die and favours."), i("Lord of the Pit ", "(3 strain): attacks twice per action and doubles its hit rolls and the demonic die of its damage rolls. You take 1 strain at the start of each of your turns while it serves you."), i("Pacts: ", "serious — summoning costs 1 strain or 1 corpse less; critical — Soul Link: when a demon damages an enemy, pay 1 corpse to restore 1 strain; lethal — demons owe twice the favours.")] }] },
+      "Plague Doctor": { dom: C, domain: "Corruption", role: "Support", quote: "“Disease is only life, misdirected. I redirect it.”",
+        line: "Turns rot and decay into tools that cripple foes and sustain allies.",
+        facts: facts(S + " (some may be sold)", "Corpses (store up to 5), soul shards", "Yes, needs a focus; can't counterspell", "Toughness, Charisma", "Light armor, spellcasting focus"),
+        ability: { name: "Soul Link", items: [i("Corpse Explosion ", "(spell): destroy a corpse to deal 1 strain to every enemy in the 8 squares around it."), i("Siphon Life ", "(free): pay X corpses to restore X strain."), i("Soul Link: ", "link your soul to one ally (an action to set or change). Siphon Life can heal your linked ally instead of you.")] },
+        aspects: [
+          { name: "Aspect of Transfusion", flavor: "Mend the deepest wounds.", items: [i("", "Spend 3 corpses to heal a serious wound on a linked ally."), i("Sell serious: ", "+1 soul link."), i("Sell serious: ", "Siphon Life can heal allies you aren't linked to."), i("Sell critical: ", "spend 5 corpses to heal a critical wound.")] },
+          { name: "Aspect of Contagion", flavor: "Raise the fallen to fight for you.", items: [i("Undead servant: ", "when a linked ally kills an enemy, spend 1–5 corpses to raise it with that much strain and dice of that size (1 = d4 … 5 = d12). Servants attack in melee (hit 2× its die + your mental die; damage its die + d20), can't react, and use the summon rules (raising and commanding take your action). They have no wound slots: a servant dies when its strain runs out, or when dismissed. They leave no corpse."), i("Sell serious: ", "raising costs 1 corpse less, at least 1 (repeatable)."), i("Sell critical: ", "servants taunt."), i("Sell lethal: ", "every corpse holds 2 charges for you.")] }] },
+      "Warrior": { dom: B, domain: "Body", role: "Tank", quote: "“No spells. No prayers. Just me, and this shield, and you.”",
+        line: "The frontline without magic: steel, shield and training.",
+        facts: facts(T, "Stamina (regain 2 per turn)", "No", "Toughness, Strength, Swiftness", "Heavy armor, shield, one-handed weapon"),
+        ability: { name: "Pack Mule", items: [i("", "+4 more carrying capacity (+6 in total with your domain)."), i("", "You are never off balance when your heavy attacks are dodged.")] },
+        aspects: [
+          { name: "Aspect of the Champion", flavor: "Challenge every enemy to face you.", items: [i("Compelled Duel ", "(no action): spend X stamina to taunt X enemies you can see until the end of their next turn. Taunts work on bosses.")] },
+          { name: "Aspect of the Barbarian", flavor: "Let your wounds drive you into a rage.", items: [i("Rage die: ", "grows with the wounds you're carrying (not scars): +1 rage per serious wound, +2 per critical, +3 for a lethal, up to 5 (1 = d4 … 5 = d12)."), i("", "Spend 2 stamina to add the rage die to any roll, as often as you can pay. Healing your wounds lowers your rage.")] }] },
+      "Hunter": { dom: B, domain: "Body", role: "DPS", quote: "“You never hear the one that gets you.”",
+        line: "Deals death through weapons, traps or a loyal beast, with no magic at all.",
+        facts: facts(D, "Stamina (regain 2 per turn)", "No", "Agility (Trapper) or Strength and Swiftness (Assassin), Perception", "Trapper: medium armor, bow. Assassin: light armor, two reaper's blades"),
+        ability: { name: "Tracker", items: [i("", "Reroll your search results when looting rooms."), i("", "When a hit roll misses, pay 2 stamina to reroll it (you must take the new result).")] },
+        aspects: [
+          { name: "Aspect of the Trapper", flavor: "Catch enemies in hidden traps.", items: [i("", "Whenever an enemy you can see moves, pay 2 stamina to declare it stepped into one of your traps (or was caught by your animal companion):"), i("Burning trap: ", "2 strain."), i("Freezing trap: ", "stunned for the turn (hard crowd control)."), i("", "Either way, it is off balance: it can't react to the next attack against it.")] },
+          { name: "Aspect of the Assassin", flavor: "Strike the helpless from the shadows.", items: [i("Reaper's blade: ", "you fight only with it: one-handed, d8, can't block, can be dual-wielded. No shields or other melee weapons."), i("", "Dodging costs you 1 less stamina, and every melee attack you dodge leaves the attacker off balance."), i("", "Your attacks against an enemy under hard crowd control (stunned, off balance, commanded…) ignore the target's armor die, and for 3 stamina such an attack deals damage one level worse.")] }] },
+      "Alchemist": { dom: B, domain: "Body", role: "Support", quote: "“Magic is just chemistry nobody bothered to write down.”",
+        line: "Supports with potions, bombs and tinctures: science, not spells.",
+        facts: facts(S, "Stamina (regain 2 per turn)", "No", "Agility, Swiftness", "Light armor, sling or one-handed weapon"),
+        ability: { name: "Potion Pouch", items: [i("", "You brew potions and trinkets, each at its own rate (“1 per X rounds”). Brewing continues while exploring, but not during downtime. Spend X stamina to advance brewing by X rounds."), i("", "You hold at most 1 of each, and your pouch is emptied at the start of every stage."), i("", "Throwing a potion is a normal ranged hit roll (Agility + Ranged Weapons + mental) with no wound roll; next to a target, no roll is needed."), i("Armor-melting acid ", "(always, 1 per round): on a hit, 1 strain, and the target is corroded until the end of its next turn.")] },
+        aspects: [
+          { name: "Aspect of the Tinkerer", flavor: "Trinkets, an action each.", items: [i("Smoke bomb ", "(1 per 5 rounds): no ranged attacks or thrown weapons until the next round; everyone is blinded."), i("Ball bearings ", "(1 per 3 rounds): one enemy is off balance until your next turn."), i("Flashbang ", "(1 per 10 rounds): all enemies are stunned until your next turn."), i("Protecting charm ", "(downtime, 1 per stage): one item can't break this stage.")] },
+          { name: "Aspect of the Brewer", flavor: "Potions, thrown or handed over.", items: [i("Health potion ", "(1 per 10 rounds): heal a serious wound or 3 strain."), i("Potion of speed ", "(1 per 5 rounds): for two turns, reroll dodges and Swiftness rolls, and sprinting gives 2 movement per stamina."), i("Replenishing potion ", "(1 per 3 rounds): restore 3 stamina."), i("Poison ", "(downtime, 1 per stage): one weapon rolls the d20 of its damage rolls twice and keeps the higher, all stage.")] }] }
+    };
+    const key = this.props.cls ?? "Paladin";
+    const x = classes[key] ?? classes["Paladin"];
+    const big = { "Paladin": 16.5, "Crusader": 16.5, "Priest": 16.5, "Abjurer": 16.5, "Bard": 16.5, "Warrior": 16.5, "Monk": 16, "Druid": 15, "Wizard": 15, "Hunter": 15, "Shaman": 14.5, "Death Knight": 14.5, "Plague Doctor": 14.5, "Alchemist": 14.5, "Warlock": 13.5 };
+    return { c: { shadow: [], ...x, fs: big[key] ?? 15, name: key in classes ? key : "Paladin", color: x.dom[0], tint: x.dom[1] } };
+  }
+}
+</script>
+</body>
+</html>

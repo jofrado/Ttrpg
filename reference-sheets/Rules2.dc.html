@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Reference: Gear and Inventory</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#ffffff}
+.h{font-family:Cinzel,serif;font-size:14px;font-weight:700;letter-spacing:0.06em;margin:0;border-bottom:2px solid #231f1a;padding-bottom:2px;color:#231f1a}
+.t{width:100%;border-collapse:collapse;font-size:12.0px;line-height:1.3}
+.t th{text-align:left;font-size:10.5px;text-transform:uppercase;letter-spacing:0.05em;color:#4f4940;border-bottom:1px solid #8f8679;padding:2px 4px;font-weight:600}
+.t td{border-bottom:1px solid #ddd6ca;padding:2px 4px;vertical-align:top}
+.t td:first-child{font-weight:600}
+.p{font-size:12.0px;line-height:1.38;margin:0}
+.ul{margin:0;padding-left:16px;font-size:12.0px;line-height:1.38;display:flex;flex-direction:column;gap:2px}
+.ol{margin:0;padding-left:18px;font-size:12.0px;line-height:1.38;display:flex;flex-direction:column;gap:2px}
+.note{font-size:12.0px;line-height:1.38;margin:0;background:#F1ECE3;border-radius:5px;padding:5px 8px}
+</style>
+</helmet>
+<div style="width: 794px; height: 1123px; box-sizing: border-box; padding: 38px 42px; display: flex; flex-direction: column; gap: 10px; font-family: Inter, sans-serif; color: #231f1a; background: #ffffff;">
+  <div style="display: flex; justify-content: space-between; align-items: baseline; border-bottom: 3px double #231f1a; padding-bottom: 6px;">
+    <h1 style="margin: 0; font-family: Cinzel, serif; font-size: 26px; letter-spacing: 0.08em; color: #231f1a;">Gear and Inventory</h1>
+    <span style="font-size: 11px; color: #5c554b; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase;">Player reference 5</span>
+  </div>
+  <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 22px; flex-grow: 1;">
+    <div style="display: flex; flex-direction: column; gap: 8px; min-width: 0;">
+      <h2 class="h">Melee weapons</h2>
+      <p class="p">Gear dice use the same five tiers as stats. Every melee weapon starts as a <b>two-handed d10</b> and changes with up to two traits. Use one trait’s heavy-attack ability per attack.</p>
+      <table class="t"><colgroup><col style="width: 27%;"><col style="width: 20%;"><col style="width: 53%;"></colgroup><thead><tr><th>Trait</th><th>Die</th><th>Heavy-attack ability</th></tr></thead><tbody><tr><td>One-handed</td><td>−2</td><td>—</td></tr><tr><td>Reach (+1 square)</td><td>−2</td><td><b>Sweep:</b> push all enemies out of reach; those who can’t move take damage and can’t close in until your next turn</td></tr><tr><td>Power</td><td>+2 (+0 if one-handed)</td><td><b>Bleeding:</b> 1 strain per round until treated</td></tr><tr><td>Parry</td><td>−2</td><td>Can parry heavy attacks</td></tr><tr><td>Thrown</td><td>−4</td><td><b>Impaled:</b> half movement until your next turn</td></tr></tbody></table>
+      <table class="t"><colgroup><col style="width: 34%;"><col style="width: 11%;"><col style="width: 42%;"><col style="width: 13%;"></colgroup><thead><tr><th>Weapon</th><th>Die</th><th>Traits</th><th>Slots</th></tr></thead><tbody><tr><td>Javelin</td><td>d4</td><td>One-handed, Thrown</td><td>1</td></tr><tr><td>Spear</td><td>d6</td><td>Reach, One-handed</td><td>1</td></tr><tr><td>Staff</td><td>d6</td><td>Reach, Parry</td><td>2</td></tr><tr><td>Short sword</td><td>d6</td><td>One-handed, Parry</td><td>1</td></tr><tr><td>Club, hammer, axe</td><td>d8</td><td>One-handed, Power</td><td>1</td></tr><tr><td>Polearm</td><td>d10</td><td>Reach, Power</td><td>2</td></tr><tr><td>Long sword</td><td>d10</td><td>Power, Parry</td><td>2</td></tr></tbody></table>
+      <h2 class="h">Ranged weapons</h2>
+      <p class="p">Every ranged weapon starts as a <b>two-handed d8</b>: One-handed −2, Reload +4. No heavy attacks. Ammunition fits every ranged weapon.</p>
+      <table class="t"><colgroup><col style="width: 34%;"><col style="width: 11%;"><col style="width: 42%;"><col style="width: 13%;"></colgroup><thead><tr><th>Weapon</th><th>Die</th><th>Traits</th><th>Slots</th></tr></thead><tbody><tr><td>Sling</td><td>d6</td><td>One-handed</td><td>1</td></tr><tr><td>Shortbow</td><td>d8</td><td>—</td><td>2</td></tr><tr><td>Hand crossbow</td><td>d10</td><td>One-handed, Reload</td><td>1</td></tr><tr><td>Heavy crossbow</td><td>d12</td><td>Reload</td><td>2</td></tr></tbody></table>
+      <h2 class="h">Spellcasting focus</h2>
+      <p class="p">A staff, wand, book, scroll, crystal, holy symbol or instrument. Casters need it in hand to cast (Druids don’t). Two-handed, 2 slots, can’t be used as a weapon, never breaks.</p>
+      <h2 class="h">Supplies</h2>
+      <table class="t"><colgroup><col style="width: 24%;"><col style="width: 76%;"></colgroup><tbody><tr><td>Bandage</td><td>Heals 1 strain. At a camp in downtime, 3 heal a serious wound.</td></tr><tr><td>Torch</td><td>Burns for 1 real hour.</td></tr><tr><td>Lantern</td><td>1 real hour per oil flask; can be refilled and paused.</td></tr><tr><td>Campfire</td><td>3 torches or 3 lanterns; 2 with flint and steel.</td></tr><tr><td>Crowbar</td><td>Opens secret entrances.</td></tr><tr><td>Ration</td><td>One per character at every rest.</td></tr></tbody></table>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 8px; min-width: 0;">
+      <h2 class="h">Armor</h2>
+      <p class="p"><b>Your role limits your armor:</b> tanks wear any armor, supports up to heavy, DPS up to medium.</p>
+      <p class="p">Armor adds one <b>bonus wound slot</b> of its tier. When that slot absorbs a wound, the armor breaks and drops one tier until repaired.</p>
+      <table class="t"><colgroup><col style="width: 22%;"><col style="width: 10%;"><col style="width: 32%;"><col style="width: 23%;"><col style="width: 13%;"></colgroup><thead><tr><th>Armor</th><th>Die</th><th>Restriction</th><th>Bonus slot</th><th>Slots</th></tr></thead><tbody><tr><td>None</td><td>d4</td><td>—</td><td>—</td><td>0</td></tr><tr><td>Light</td><td>d6</td><td>—</td><td>+1 strain</td><td>1</td></tr><tr><td>Medium</td><td>d8</td><td>Dodge +1 stamina</td><td>+1 serious</td><td>1</td></tr><tr><td>Heavy</td><td>d10</td><td>Can’t dodge; tanks and supports</td><td>+1 critical</td><td>2</td></tr><tr><td>Superheavy</td><td>d12</td><td>Can’t dodge, −1 move; tanks only</td><td>+1 lethal</td><td>2</td></tr></tbody></table>
+      <h2 class="h">Shields</h2>
+      <table class="t"><colgroup><col style="width: 22%;"><col style="width: 11%;"><col style="width: 12%;"><col style="width: 42%;"><col style="width: 13%;"></colgroup><thead><tr><th>Shield</th><th>Block</th><th>Hands</th><th>Notes</th><th>Slots</th></tr></thead><tbody><tr><td>Buckler</td><td>d4</td><td>None</td><td>Can’t block ranged</td><td>1</td></tr><tr><td>Shield</td><td>d8</td><td>One</td><td>—</td><td>1</td></tr><tr><td>Tower shield</td><td>d12</td><td>One</td><td>Immune to ranged; no dodging; −1 move; can block line of sight for spells</td><td>2</td></tr></tbody></table>
+      <h2 class="h">Inventory</h2>
+      <p class="p">Everything you carry, worn or packed, goes into <b>8 slots</b>. <b>+2</b> for Humans, <b>+2</b> for Body classes, and the Warrior’s Pack Mule gives <b>+4</b> more.</p>
+      <table class="t"><colgroup><col style="width: 78%;"><col style="width: 22%;"></colgroup><thead><tr><th>Item</th><th>Slots</th></tr></thead><tbody><tr><td>Heavy or superheavy armor</td><td>2</td></tr><tr><td>Light or medium armor</td><td>1</td></tr><tr><td>Two-handed weapon, focus, tower shield</td><td>2</td></tr><tr><td>Other weapons and shields</td><td>1</td></tr><tr><td>Ammunition</td><td>1 per 20</td></tr><tr><td>Rations · torches</td><td>1 per 3</td></tr><tr><td>Bandages</td><td>1 per 10</td></tr><tr><td>Crowbar, flint and steel, lantern, oil flask, rope, flask</td><td>1 each</td></tr><tr><td>A fallen ally’s body</td><td>4</td></tr></tbody></table>
+      <p class="p"><b>Full hands:</b> to pick up loot or carry a body, drop something to make room.</p>
+      <h2 class="h">Breakage and repair</h2>
+      <p class="p">Whenever you roll an equipment die, also roll a <b>d20</b>. On a 1 it breaks: weapons and armor drop one step; shields can’t be used until repaired; a d4 weapon is unusable until repaired. Repair and upgrade during downtime.</p>
+    </div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":794,"height":1123}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

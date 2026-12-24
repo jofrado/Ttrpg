@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Reference: Exploring the Dungeon</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#ffffff}
+.h{font-family:Cinzel,serif;font-size:16px;font-weight:700;letter-spacing:0.06em;margin:0;border-bottom:2px solid #231f1a;padding-bottom:2px;color:#231f1a}
+.t{width:100%;border-collapse:collapse;font-size:13.6px;line-height:1.3}
+.t th{text-align:left;font-size:12.1px;text-transform:uppercase;letter-spacing:0.05em;color:#4f4940;border-bottom:1px solid #8f8679;padding:2px 4px;font-weight:600}
+.t td{border-bottom:1px solid #ddd6ca;padding:2px 4px;vertical-align:top}
+.t td:first-child{font-weight:600}
+.p{font-size:13.6px;line-height:1.38;margin:0}
+.ul{margin:0;padding-left:16px;font-size:13.6px;line-height:1.38;display:flex;flex-direction:column;gap:2px}
+.ol{margin:0;padding-left:18px;font-size:13.6px;line-height:1.38;display:flex;flex-direction:column;gap:2px}
+.note{font-size:13.6px;line-height:1.38;margin:0;background:#F1ECE3;border-radius:5px;padding:5px 8px}
+</style>
+</helmet>
+<div style="width: 794px; height: 1123px; box-sizing: border-box; padding: 38px 42px; display: flex; flex-direction: column; gap: 10px; font-family: Inter, sans-serif; color: #231f1a; background: #ffffff;">
+  <div style="display: flex; justify-content: space-between; align-items: baseline; border-bottom: 3px double #231f1a; padding-bottom: 6px;">
+    <h1 style="margin: 0; font-family: Cinzel, serif; font-size: 26px; letter-spacing: 0.08em; color: #231f1a;">Exploring the Dungeon</h1>
+    <span style="font-size: 11px; color: #5c554b; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase;">Player reference 7</span>
+  </div>
+  <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 22px; flex-grow: 1;">
+    <div style="display: flex; flex-direction: column; gap: 10px; min-width: 0;">
+      <h2 class="h">Stages</h2>
+      <p class="p">A dungeon has six stages. Stages 1–5 are mazes of 10–15 rooms joined by narrow corridors. Each stage has one way down: find it and descend.</p>
+      <table class="t"><colgroup><col style="width: 18%;"><col style="width: 26%;"><col style="width: 56%;"></colgroup><thead><tr><th>Stage</th><th>Danger</th><th>Boss</th></tr></thead><tbody><tr><td>1</td><td>Unsafe</td><td>—</td></tr><tr><td>2</td><td>Unsafe</td><td>First boss</td></tr><tr><td>3</td><td>Risky</td><td>—</td></tr><tr><td>4</td><td>Risky</td><td>Second boss, and the statue</td></tr><tr><td>5</td><td>Deadly</td><td>—</td></tr><tr><td>6</td><td>Final</td><td>The last boss</td></tr></tbody></table>
+      <h2 class="h">Moving and time</h2>
+      <ul class="ul"><li>The dungeon is played in rounds even while you walk; wandering creatures can find you at any time.</li><li><b>Light burns in real time:</b> a torch lasts one real hour. When the last light goes out you are in darkness (−2 morale while it lasts).</li><li><b>Seeing:</b> without light you only see the room or corridor you are in. With a light source you also see the rooms and corridors next to it.</li><li><b>Looking into a corridor:</b> from a room, you only see into a corridor if you stand in line with its doorway (the row or column straight out through it) or one square to the side.</li></ul>
+      <h2 class="h">Rooms</h2>
+      <p class="p">You enter each stage through an empty room. Other rooms may hold enemies, traps nearby, or something worth finding.</p>
+      <table class="t"><colgroup><col style="width: 36%;"><col style="width: 64%;"></colgroup><thead><tr><th>Room</th><th>What you can do there</th></tr></thead><tbody><tr><td>Abandoned campsite</td><td>Rest, and search what was left behind</td></tr><tr><td>Kitchen</td><td>Search for rations, oil and light</td></tr><tr><td>Armory</td><td>Search for weapons, armor and shields</td></tr><tr><td>Forge</td><td>Repair or upgrade gear at better odds</td></tr><tr><td>Storage</td><td>Search for supplies (one extra find)</td></tr><tr><td>Statue (stage 4)</td><td>Heal a character or bring a fallen one back</td></tr><tr><td>Boss chamber</td><td>The boss, and the way down</td></tr></tbody></table>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 10px; min-width: 0;">
+      <h2 class="h">Traps and secret ways</h2>
+      <ul class="ul"><li>At the start of the run, every player rolls <b>Perception + Awareness + mental</b>; the GM writes the totals down.</li><li>When the party passes a trap or a secret entrance, the GM checks a stored total. High enough: you spot it and can avoid or disarm it. Too low: the trap goes off, or you walk past the entrance.</li><li>After each trap, roll a fresh total for the GM.</li><li>A triggered trap strikes like an attack: react as the GM tells you (usually a dodge).</li><li>A missed secret entrance can still be found by searching the wall it is in. A crowbar opens it.</li><li>Stages 1, 3 and 5 may hide a second way down.</li></ul>
+      <h2 class="h">Stealth</h2>
+      <p class="p">When no enemy can see you, or you are in cover, roll <b>Perception + Stealth + mental</b> to hide. An enemy who wants to find you must beat your total plus the number of squares between you.</p>
+      <h2 class="h">Strangers</h2>
+      <p class="p">Not everyone down here wants you dead. When you meet a scholar, merchant or another adventurer, whoever speaks for the party rolls <b>d6 + Charisma</b>. The higher, the friendlier:</p>
+      <table class="t"><thead><tr><th>Roll</th><th>7 or less</th><th>8–9</th><th>10</th><th>11–12</th><th>13+</th></tr></thead><tbody><tr><td>Attitude</td><td>Hostile</td><td>Suspicious</td><td>Neutral</td><td>Curious</td><td>Friendly</td></tr></tbody></table>
+      <ul class="ul"><li><b>Merchants</b> trade (never weapons, armor or shields, and they won’t take broken gear).</li><li><b>Scholars</b> share what they know: special rooms, traps, the way down.</li><li><b>Adventurers</b> may help you, ask for supplies, or rob you.</li></ul>
+      <h2 class="h">Searching</h2>
+      <p class="p">In a kitchen, armory, storage room or campsite, one character rolls <b>Perception + Awareness + mental</b>. The total sets how many finds you roll for:</p>
+      <table class="t"><thead><tr><th>Total</th><th>11 or less</th><th>12–16</th><th>17–21</th><th>22+</th></tr></thead><tbody><tr><td>Finds</td><td>1</td><td>2</td><td>3</td><td>4</td></tr></tbody></table>
+    </div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":794,"height":1123}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

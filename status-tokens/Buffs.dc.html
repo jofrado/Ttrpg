@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Status tokens, sheet 2: buffs, forms and enchantments</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&amp;family=Inter:wght@400;600&amp;display=swap" rel="stylesheet">
+<style>body{margin:0;background:#ffffff}</style>
+</helmet>
+<div style="width: 794px; height: 1123px; box-sizing: border-box; padding: 40px; display: flex; flex-direction: column; gap: 12px; font-family: Inter, sans-serif; color: #231f1a; background: #ffffff;">
+  <div style="display: flex; justify-content: space-between; align-items: baseline; height: 28px;">
+    <h1 style="margin: 0; font-family: Cinzel, serif; font-size: 20px; letter-spacing: 0.08em;">Status Tokens · Buffs / forms</h1>
+    <span style="font-size: 11px; color: #5c554b;">Green: buff · Blue: form or stance · Amber: weapon enchantment</span>
+  </div>
+  <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); grid-auto-rows: 156px; gap: 12px;">
+    <sc-for list="{{tokens}}" as="t" hint-placeholder-count="18">
+      <div style="border: 1.2px dashed #8f8679; border-radius: 10px; padding: 6px; box-sizing: border-box; display: flex;">
+        <div style="flex-grow: 1; border: 2px solid {{t.color}}; border-radius: 6px; display: flex; flex-direction: column; overflow: hidden;">
+          <div style="background: {{t.color}}; color: #ffffff; display: flex; justify-content: space-between; align-items: center; padding: 3px 8px; font-size: 9.5px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase;"><span>{{t.kind}}</span><span>{{t.tag}}</span></div>
+          <div style="padding: 5px 9px 6px; display: flex; flex-direction: column; gap: 3px; flex-grow: 1;">
+            <span style="font-family: Cinzel, serif; font-size: 16px; font-weight: 700; color: {{t.color}};">{{t.name}}</span>
+            <span style="font-size: 11.5px; line-height: 1.32; flex-grow: 1;">{{t.effect}}</span>
+            <span style="font-size: 10px; color: #4f4940; border-top: 1px solid #d6cfc3; padding-top: 3px;">{{t.ends}}</span>
+          </div>
+        </div>
+      </div>
+    </sc-for>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":794,"height":1123}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const G = '#1F5C45', B = '#2E4A86', A = '#7A4E08';
+    const b = (name, tag, effect, ends) => ({ name, tag, effect, ends, kind: 'Buff', color: G });
+    const f = (name, tag, effect, ends) => ({ name, tag, effect, ends, kind: 'Form', color: B });
+    const e = (name, tag, effect, ends) => ({ name, tag, effect, ends, kind: 'Enchantment', color: A });
+    return { tokens: [
+      b('Warded', 'Abjurer', 'The Abjurer may pay 2 mana to let you reroll a reaction (Warding: 1 mana for a free block).', 'Ends: never'),
+      b('Divine shield', 'Paladin', 'Blocks the next damage you would take.', 'Ends: when it blocks'),
+      b('Blessed', 'Priest', 'Add a blessing die (d__) to one roll of your choice.', 'Ends: when used'),
+      b('Blessing of the Moon', 'Druid', 'Double the results of all your dice rolls (not the d20 of a damage roll).', "Ends: start of the Druid's next turn"),
+      b('Speed', 'Bard', 'Your reactions cost 1 less stamina.', 'Ends: start of your next turn'),
+      b('Potion of speed', 'Alchemist', 'Reroll dodges and Swiftness rolls; sprinting gives 2 movement per stamina.', 'Ends: after two of your turns'),
+      b('Poisoned weapon', 'Alchemist', 'Damage rolls with this weapon roll the d20 twice and keep the higher.', 'Ends: end of the stage'),
+      b('Protecting charm', 'Alchemist', "This item can't break.", 'Ends: end of the stage'),
+      b('Soul link', 'Plague Doctor', "The Plague Doctor's Siphon Life can heal you.", 'Ends: when the link is moved'),
+      f('Defensive stance', 'Monk', 'Movement halved; you can block without a shield.', 'Ends: start of your turn, unless you pay 1 balance'),
+      f('Bear form', 'Druid', 'Roll balance die for gear. Reroll reactions and defense, keep the higher. No spells.', 'Ends: when you leave the form'),
+      f('Cat form', 'Druid', 'Roll balance die for gear. Reroll hit rolls, keep the higher. Movement doubled. No spells.', 'Ends: when you leave the form'),
+      f('Treant form', 'Druid', 'Rooted (movement 0). Block without a shield. Reroll every roll, keep the higher. No spells.', 'Ends: start of turn, unless you pay 2 stamina'),
+      f('Moonkin form', 'Druid', "You can't attack, but you can cast; Blessing of the Moon needs this form.", 'Ends: when you leave the form'),
+      e('Windfury', 'Air', 'Attack twice with this weapon this turn.', 'Ends: start of your next turn'),
+      e('Flame weapon', 'Fire', 'Enemies you hit with this weapon start burning.', 'Ends: start of your next turn'),
+      e('Flowing weapon', 'Water', 'Reroll this weapon’s hit roll, and you may move again after attacking.', 'Ends: start of your next turn'),
+      e('Stone weapon', 'Earth', 'Damage rolls roll the d20 twice and keep the higher.', 'Ends: start of your next turn')
+    ] };
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Reference: Morale and Luck</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#ffffff}
+.h{font-family:Cinzel,serif;font-size:16.5px;font-weight:700;letter-spacing:0.06em;margin:0;border-bottom:2px solid #231f1a;padding-bottom:2px;color:#231f1a}
+.t{width:100%;border-collapse:collapse;font-size:14px;line-height:1.3}
+.t th{text-align:left;font-size:12.5px;text-transform:uppercase;letter-spacing:0.05em;color:#4f4940;border-bottom:1px solid #8f8679;padding:2px 4px;font-weight:600}
+.t td{border-bottom:1px solid #ddd6ca;padding:2px 4px;vertical-align:top}
+.t td:first-child{font-weight:600}
+.p{font-size:14px;line-height:1.38;margin:0}
+.ul{margin:0;padding-left:16px;font-size:14px;line-height:1.38;display:flex;flex-direction:column;gap:2px}
+.ol{margin:0;padding-left:18px;font-size:14px;line-height:1.38;display:flex;flex-direction:column;gap:2px}
+.note{font-size:14px;line-height:1.38;margin:0;background:#F1ECE3;border-radius:5px;padding:5px 8px}
+</style>
+</helmet>
+<div style="width: 794px; height: 1123px; box-sizing: border-box; padding: 38px 42px; display: flex; flex-direction: column; gap: 10px; font-family: Inter, sans-serif; color: #231f1a; background: #ffffff;">
+  <div style="display: flex; justify-content: space-between; align-items: baseline; border-bottom: 3px double #231f1a; padding-bottom: 6px;">
+    <h1 style="margin: 0; font-family: Cinzel, serif; font-size: 26px; letter-spacing: 0.08em; color: #231f1a;">Morale and Luck</h1>
+    <span style="font-size: 11px; color: #5c554b; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase;">Player reference 4</span>
+  </div>
+  <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 22px; flex-grow: 1;">
+    <div style="display: flex; flex-direction: column; gap: 10px; min-width: 0;">
+      <h2 class="h">Morale</h2>
+      <p class="p">Morale is your will to keep going. It runs from <b>+2</b> to <b>−2</b> and sets your <b>mental die</b>, which you add to almost every roll. Everyone starts a run at +2.</p>
+      <div style="display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px;">
+<div style="border: 2px solid #231f1a; border-radius: 8px; padding: 8px 4px; display: flex; flex-direction: column; align-items: center; gap: 2px; background: #E9F0E1;">
+<span style="font-family: Cinzel, serif; font-weight: 700; font-size: 26px;">+2</span>
+<span style="font-size: 15px; font-weight: 600;">d12</span>
+<span style="font-size: 11px; color: #4f4940; text-align: center;">3 downtime actions</span>
+</div>
+<div style="border: 2px solid #231f1a; border-radius: 8px; padding: 8px 4px; display: flex; flex-direction: column; align-items: center; gap: 2px; background: #EEF2E6;">
+<span style="font-family: Cinzel, serif; font-weight: 700; font-size: 26px;">+1</span>
+<span style="font-size: 15px; font-weight: 600;">d10</span>
+<span style="font-size: 11px; color: #4f4940; text-align: center;">3 downtime actions</span>
+</div>
+<div style="border: 2px solid #231f1a; border-radius: 8px; padding: 8px 4px; display: flex; flex-direction: column; align-items: center; gap: 2px; background: #F4F1E8;">
+<span style="font-family: Cinzel, serif; font-weight: 700; font-size: 26px;">0</span>
+<span style="font-size: 15px; font-weight: 600;">d8</span>
+<span style="font-size: 11px; color: #4f4940; text-align: center;">2 downtime actions</span>
+</div>
+<div style="border: 2px solid #231f1a; border-radius: 8px; padding: 8px 4px; display: flex; flex-direction: column; align-items: center; gap: 2px; background: #F6EAE2;">
+<span style="font-family: Cinzel, serif; font-weight: 700; font-size: 26px;">−1</span>
+<span style="font-size: 15px; font-weight: 600;">d6</span>
+<span style="font-size: 11px; color: #4f4940; text-align: center;">1 downtime action</span>
+</div>
+<div style="border: 2px solid #231f1a; border-radius: 8px; padding: 8px 4px; display: flex; flex-direction: column; align-items: center; gap: 2px; background: #F5E1DC;">
+<span style="font-family: Cinzel, serif; font-weight: 700; font-size: 26px;">−2</span>
+<span style="font-size: 15px; font-weight: 600;">d4</span>
+<span style="font-size: 11px; color: #4f4940; text-align: center;">1 downtime action</span>
+</div>
+</div>
+      <p class="note">If morale would drop below −2, your character is <b>lost</b>: they give up, lose hope, or worse.</p>
+      <h2 class="h">Losing morale</h2>
+      <table class="t"><colgroup><col style="width: 64%;"><col style="width: 36%;"></colgroup><thead><tr><th>Event</th><th>Morale</th></tr></thead><tbody><tr><td>An ally dies</td><td>−3</td></tr><tr><td>Light runs out unexpectedly</td><td>−1</td></tr><tr><td>In darkness (while it lasts)</td><td>−2</td></tr><tr><td>Missed meal</td><td>−1, then −2, −3…</td></tr><tr><td>Missed rest</td><td>−1, then −2, −3…</td></tr><tr><td>You take a critical wound</td><td>−1</td></tr><tr><td>You take a lethal wound</td><td>−2</td></tr><tr><td>Your last luck is used</td><td>−1, and your maximum drops by 1</td></tr></tbody></table>
+      <h2 class="h">Gaining morale</h2>
+      <table class="t"><colgroup><col style="width: 64%;"><col style="width: 36%;"></colgroup><thead><tr><th>Event</th><th>Morale</th></tr></thead><tbody><tr><td>Finished rest (with light and food)</td><td>+1</td></tr><tr><td>Stage cleared</td><td>+1</td></tr><tr><td>Reaching a camp</td><td>+1</td></tr><tr><td>A critical wound healed</td><td>+1</td></tr><tr><td>A lethal wound healed</td><td>+2</td></tr><tr><td>An ally revived</td><td>+3</td></tr><tr><td>Tell a story (downtime action)</td><td>+1</td></tr><tr><td>Inspire (Bard, 5 mana)</td><td>+1 to the whole party</td></tr><tr><td>A friendly adventurer</td><td>+1</td></tr></tbody></table>
+      <p class="p">Morale never goes above your maximum (+2, or +1 once your luck is gone).</p>
+      <h2 class="h">Nature classes</h2>
+      <p class="note">Monks, Shamans and Druids have <b>no luck die</b>, but their morale can <b>never drop below 0</b>.</p>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 10px; min-width: 0;">
+      <h2 class="h">Food and light</h2>
+      <ul class="ul"><li><b>Missed meal:</b> every character eats a ration at each rest. Skipping it costs −1 morale, and each further missed meal costs one more (−2, −3…).</li><li><b>Undead</b> can go one extra rest without food before missed meals cost morale.</li><li><b>Light</b> burns in real time: a torch lasts one real hour, a lantern one hour per oil flask.</li><li>When the last light goes out you are <b>in darkness</b>: −2 morale while it lasts. If it happens unexpectedly, another −1.</li><li>A rest only gives its +1 morale if the party had light and food.</li></ul>
+      <h2 class="h">Downtime actions</h2>
+      <p class="p">Your morale when a rest starts sets how many downtime actions you get.</p>
+      <table class="t"><thead><tr><th>Morale</th><th>−2 or −1</th><th>0</th><th>+1 or +2</th></tr></thead><tbody><tr><td>Actions</td><td>1</td><td>2</td><td>3</td></tr></tbody></table>
+      <h2 class="h">Luck</h2>
+      <p class="p">You start every run with a <b>d12 luck die</b>. After any roll, you may roll your luck die and add it to the result.</p>
+      <div style="display: flex; align-items: center; gap: 6px; flex-wrap: wrap;">
+<span style="border: 1.5px solid #231f1a; border-radius: 14px; padding: 3px 12px; font-size: 13px; font-weight: 600;">d12</span><span style="font-size: 13px;">→</span><span style="border: 1.5px solid #231f1a; border-radius: 14px; padding: 3px 12px; font-size: 13px; font-weight: 600;">d10</span><span style="font-size: 13px;">→</span><span style="border: 1.5px solid #231f1a; border-radius: 14px; padding: 3px 12px; font-size: 13px; font-weight: 600;">d8</span><span style="font-size: 13px;">→</span><span style="border: 1.5px solid #231f1a; border-radius: 14px; padding: 3px 12px; font-size: 13px; font-weight: 600;">d6</span><span style="font-size: 13px;">→</span><span style="border: 1.5px solid #231f1a; border-radius: 14px; padding: 3px 12px; font-size: 13px; font-weight: 600;">d4</span><span style="font-size: 13px;">→</span><span style="border: 1.5px solid #231f1a; border-radius: 14px; padding: 3px 12px; font-size: 13px; font-weight: 600;">gone</span></div>
+      <ul class="ul"><li>Each use drops the die one step. After the d4 it is gone: five uses per run.</li><li>Using the last one costs <b>1 morale</b> and lowers your <b>maximum morale to +1</b>.</li><li>Luck never comes back during a run.</li></ul>
+      <h2 class="h">Insanity (Holy classes)</h2>
+      <ul class="ul"><li>When your morale would drop below −2, you may <b>go insane</b> instead of being lost. You may also choose to go insane whenever your morale is below 0. There is no way back this run.</li><li>Your morale <b>turns</b>: −2 = d12, −1 = d10, 0 = d8, +1 = d6, +2 = d4. You can't be lost to morale; it stops at −2.</li><li><b>Insanity</b> replaces faith (0–5, starts at 0): +1 per point of morale lost, per enemy damaged and per kill; prayer gives none. You may roll it instead of your mental die.</li><li>You lose your <b>luck die</b> and all <b>healing</b>. Your class sheet shows what else changes.</li></ul>
+    </div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":794,"height":1123}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>
